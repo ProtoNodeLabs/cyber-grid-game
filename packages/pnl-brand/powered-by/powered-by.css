@@ -1,0 +1,312 @@
+/* PNL brand v1.5.2. Powered by Proto Node Labs: footer band (.pnl-powered),
+   compact chip (.pnl-by) and page fade (.pnl-fade). Load after core.css and the
+   app file. Generated, do not edit. */
+:root,
+[data-theme="light"] {
+  --pnl-pb-top: #F7F9FF;
+  --pnl-pb-bottom: #EAEFFB;
+  --pnl-pb-text: #0C1B3A;
+  --pnl-pb-muted: #4A5568;
+  --pnl-pb-hover: #0C1B3A;
+  --pnl-pb-chip: #FFFFFF;
+  --pnl-pb-chip-hover: #FFFFFF;
+  --pnl-pb-edge: rgba(12, 27, 58, .14);
+  --pnl-pb-ring: 0.45;
+  --pnl-pb-sheen: rgba(12, 27, 58, .05);
+  --pnl-pb-glow: 7%;
+  --pnl-pb-glow-gold: 6%;
+  --pnl-pb-glow-up: 4%;
+  --pnl-pb-halo: .16;
+  --pnl-pb-hot: 0%;
+  --pnl-pb-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .05  0 0 0 0 .11  0 0 0 0 .23  .11 0 0 0 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+  --pnl-pb-blend: normal;
+  --pnl-pb-logo-radius: 50%;
+  --pnl-pb-logo-scale: 1;
+  --pnl-pb-logo-inset: 0px;
+  --pnl-pb-logo-edge: rgba(12, 27, 58, .1);
+  --pnl-pb-logo-shade: rgba(12, 27, 58, .2);
+  --pnl-pb-logo-lift: 46%;
+  --pnl-pb-chip-shadow: 0 1px 2px rgba(12, 27, 58, .06);
+  --pnl-pb-chip-shadow-hover: 0 1px 2px rgba(12, 27, 58, .06), 0 6px 16px -8px rgba(12, 27, 58, .28);
+}
+
+@media (prefers-color-scheme: dark) {
+  :where(:root:not([data-theme])) {
+    --pnl-pb-top: #0A1630;
+    --pnl-pb-bottom: #060C18;
+    --pnl-pb-text: #FFFFFF;
+    --pnl-pb-muted: #A9B6D3;
+    --pnl-pb-hover: #FFFFFF;
+    --pnl-pb-chip: #1B2946;
+    --pnl-pb-chip-hover: #273450;
+    --pnl-pb-edge: rgba(255, 255, 255, .13);
+    --pnl-pb-ring: 0.4;
+    --pnl-pb-sheen: rgba(255, 255, 255, .09);
+    --pnl-pb-glow: 20%;
+    --pnl-pb-glow-gold: 12%;
+    --pnl-pb-glow-up: 11%;
+    --pnl-pb-halo: .75;
+    --pnl-pb-hot: 42%;
+    --pnl-pb-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  .1 0 0 0 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+    --pnl-pb-blend: lighten;
+    --pnl-pb-logo-radius: 0;
+    --pnl-pb-logo-scale: 1.16;
+    --pnl-pb-logo-inset: -3px;
+    --pnl-pb-logo-edge: transparent;
+    --pnl-pb-logo-shade: transparent;
+    --pnl-pb-logo-lift: 0%;
+    --pnl-pb-chip-shadow: inset 0 1px 0 rgba(255, 255, 255, .06);
+    --pnl-pb-chip-shadow-hover: inset 0 1px 0 rgba(255, 255, 255, .1), 0 4px 14px -6px rgba(0, 0, 0, .5);
+  }
+}
+[data-theme="dark"] {
+  --pnl-pb-top: #0A1630;
+  --pnl-pb-bottom: #060C18;
+  --pnl-pb-text: #FFFFFF;
+  --pnl-pb-muted: #A9B6D3;
+  --pnl-pb-hover: #FFFFFF;
+  --pnl-pb-chip: #1B2946;
+  --pnl-pb-chip-hover: #273450;
+  --pnl-pb-edge: rgba(255, 255, 255, .13);
+  --pnl-pb-ring: 0.4;
+  --pnl-pb-sheen: rgba(255, 255, 255, .09);
+  --pnl-pb-glow: 20%;
+  --pnl-pb-glow-gold: 12%;
+  --pnl-pb-glow-up: 11%;
+  --pnl-pb-halo: .75;
+  --pnl-pb-hot: 42%;
+  --pnl-pb-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  .1 0 0 0 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+  --pnl-pb-blend: lighten;
+  --pnl-pb-logo-radius: 0;
+  --pnl-pb-logo-scale: 1.16;
+  --pnl-pb-logo-inset: -3px;
+  --pnl-pb-logo-edge: transparent;
+  --pnl-pb-logo-shade: transparent;
+  --pnl-pb-logo-lift: 0%;
+  --pnl-pb-chip-shadow: inset 0 1px 0 rgba(255, 255, 255, .06);
+  --pnl-pb-chip-shadow-hover: inset 0 1px 0 rgba(255, 255, 255, .1), 0 4px 14px -6px rgba(0, 0, 0, .5);
+}
+
+/* Footer band. Layers, top to bottom: grain, accent glow, gold glow, depth. */
+.pnl-powered {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 72px;
+  padding: 14px 16px;
+  background: linear-gradient(180deg, var(--pnl-pb-top), var(--pnl-pb-bottom));
+  background:
+    var(--pnl-pb-grain),
+    radial-gradient(var(--pnl-pb-glow-w, 36%) 130% at calc(var(--pnl-pb-glow-x, 50%) - 14%) 0%, color-mix(in srgb, var(--pnl-link, #2563EB) var(--pnl-pb-glow), transparent), transparent 70%),
+    radial-gradient(var(--pnl-pb-glow-w, 36%) 130% at calc(var(--pnl-pb-glow-x, 50%) + 14%) 0%, color-mix(in srgb, var(--pnl-gold, #F2C94C) var(--pnl-pb-glow-gold), transparent), transparent 70%),
+    linear-gradient(180deg, var(--pnl-pb-top), var(--pnl-pb-bottom));
+  color: var(--pnl-pb-text);
+  font-family: var(--pnl-font-body, "Public Sans", "Segoe UI", system-ui, sans-serif);
+  -webkit-font-smoothing: antialiased;
+}
+/* The rule: a one pixel hairline, the app accent running into PNL gold with a
+   lit centre, and a tight bloom under it. */
+.pnl-powered::before,
+.pnl-powered::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--pnl-link, #2563EB) 26%, var(--pnl-gold, #F2C94C) 74%, transparent);
+  background: linear-gradient(90deg in oklab, transparent, var(--pnl-link, #2563EB) 26%, color-mix(in oklab, color-mix(in oklab, var(--pnl-link, #2563EB), var(--pnl-gold, #F2C94C)), #FFFFFF var(--pnl-pb-hot)) 50%, var(--pnl-gold, #F2C94C) 74%, transparent);
+  pointer-events: none;
+}
+.pnl-powered::after {
+  height: 6px;
+  filter: blur(6px);
+  opacity: var(--pnl-pb-halo);
+  z-index: -1;
+}
+.pnl-powered--end { justify-content: flex-end; padding-inline: 24px; --pnl-pb-glow-x: 84%; }
+.pnl-powered--end::before,
+.pnl-powered--end::after {
+  background: linear-gradient(90deg, transparent 24%, var(--pnl-link, #2563EB) 64%, var(--pnl-gold, #F2C94C));
+  background: linear-gradient(90deg in oklab, transparent 24%, var(--pnl-link, #2563EB) 60%, color-mix(in oklab, color-mix(in oklab, var(--pnl-link, #2563EB), var(--pnl-gold, #F2C94C)), #FFFFFF var(--pnl-pb-hot)) 82%, var(--pnl-gold, #F2C94C));
+}
+.pnl-powered__link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 6px 22px;
+  border-radius: 12px;
+  background: linear-gradient(105deg, transparent 42%, var(--pnl-pb-sheen) 50%, transparent 58%) no-repeat 100% 0 / 260% 100%;
+  color: inherit;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: box-shadow var(--pnl-dur, 280ms) var(--pnl-ease, cubic-bezier(.16, 1, .3, 1));
+}
+/* Hover: one sheen sweep, the underline draws, the arrow steps in. */
+.pnl-powered__link:hover,
+.pnl-by:hover {
+  background-position: 0 0;
+  transition: background-position 900ms var(--pnl-ease, cubic-bezier(.16, 1, .3, 1)), background-color var(--pnl-dur, 280ms) var(--pnl-ease, cubic-bezier(.16, 1, .3, 1)), border-color var(--pnl-dur, 280ms) var(--pnl-ease, cubic-bezier(.16, 1, .3, 1)), box-shadow var(--pnl-dur, 280ms) var(--pnl-ease, cubic-bezier(.16, 1, .3, 1));
+}
+.pnl-powered__link::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 7px;
+  width: 9px;
+  height: 9px;
+  margin-top: -5px;
+  background: var(--pnl-pb-muted);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10' fill='none' stroke='%23000' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 7.5l5-5M3.5 2.5h4v4'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10' fill='none' stroke='%23000' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 7.5l5-5M3.5 2.5h4v4'/%3E%3C/svg%3E") center / contain no-repeat;
+  opacity: 0;
+  transform: translate(-4px, 3px);
+  transition: opacity var(--pnl-dur-fast, 180ms) ease, transform var(--pnl-dur, 280ms) var(--pnl-ease, cubic-bezier(.16, 1, .3, 1));
+}
+.pnl-powered__link:hover::after,
+.pnl-powered__link:focus-visible::after { opacity: 1; transform: none; }
+.pnl-powered__by {
+  margin-right: -.2em;
+  font-family: var(--pnl-font-mono, "IBM Plex Mono", ui-monospace, "Consolas", monospace);
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--pnl-pb-muted);
+}
+.pnl-powered__logo,
+.pnl-by__logo {
+  flex: none;
+  object-fit: contain;
+  border-radius: var(--pnl-pb-logo-radius);
+  mix-blend-mode: var(--pnl-pb-blend);
+  transform: scale(var(--pnl-pb-logo-scale));
+  box-shadow:
+    0 0 0 1px var(--pnl-pb-logo-edge),
+    0 1px 2px var(--pnl-pb-logo-shade),
+    0 6px 14px -6px color-mix(in srgb, var(--pnl-link, #2563EB) var(--pnl-pb-logo-lift), transparent);
+}
+.pnl-powered__logo { width: 30px; height: 30px; margin-inline: var(--pnl-pb-logo-inset); }
+.pnl-powered__name,
+.pnl-by__name {
+  font-family: var(--pnl-font-display, "Sora", "Segoe UI", system-ui, sans-serif);
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  background: linear-gradient(90deg, var(--pnl-link, #2563EB), var(--pnl-gold, #F2C94C)) no-repeat 0 100% / 0 1px;
+  transition: color var(--pnl-dur-fast, 180ms) ease, background-size var(--pnl-dur-slow, 420ms) var(--pnl-ease, cubic-bezier(.16, 1, .3, 1));
+}
+.pnl-powered__name { font-size: 15px; letter-spacing: -.012em; padding-block: 5px; }
+.pnl-powered__link:hover .pnl-powered__name,
+.pnl-powered__link:focus-visible .pnl-powered__name,
+.pnl-by:hover .pnl-by__name,
+.pnl-by:focus-visible .pnl-by__name { color: var(--pnl-pb-hover); background-size: 100% 1px; }
+/* Focus: a solid ring plus a soft glow in the app's focus colour. */
+.pnl-powered__link:focus-visible,
+.pnl-by:focus-visible {
+  outline: 2px solid var(--pnl-focus, #2563EB);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px color-mix(in srgb, var(--pnl-focus, #2563EB) 24%, transparent);
+}
+
+/* Compact chip. Quiet at rest: a neutral edge with a trace of the accent to gold
+   ring. On hover the ring comes up to full and a sheen crosses once. */
+.pnl-by {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  box-sizing: border-box;
+  height: 30px;
+  padding: 0 12px 0 3px;
+  border: 1px solid var(--pnl-pb-edge);
+  border-radius: 999px;
+  background: linear-gradient(105deg, transparent 42%, var(--pnl-pb-sheen) 50%, transparent 58%) padding-box no-repeat 100% 0 / 260% 100% var(--pnl-pb-chip);
+  box-shadow: var(--pnl-pb-chip-shadow);
+  color: var(--pnl-pb-text);
+  font-family: var(--pnl-font-body, "Public Sans", "Segoe UI", system-ui, sans-serif);
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  vertical-align: middle;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color var(--pnl-dur, 280ms) var(--pnl-ease, cubic-bezier(.16, 1, .3, 1)), border-color var(--pnl-dur, 280ms) var(--pnl-ease, cubic-bezier(.16, 1, .3, 1)), box-shadow var(--pnl-dur, 280ms) var(--pnl-ease, cubic-bezier(.16, 1, .3, 1));
+}
+.pnl-by:hover { background-color: var(--pnl-pb-chip-hover); border-color: transparent; box-shadow: var(--pnl-pb-chip-shadow-hover); }
+/* The ring is drawn over the border, so it stays one device pixel crisp. */
+.pnl-by::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  padding: 1px;
+  border-radius: inherit;
+  background: linear-gradient(100deg, var(--pnl-link, #2563EB), var(--pnl-gold, #F2C94C));
+  background: linear-gradient(100deg in oklab, var(--pnl-link, #2563EB), var(--pnl-gold, #F2C94C));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  opacity: var(--pnl-pb-ring);
+  pointer-events: none;
+  transition: opacity var(--pnl-dur, 280ms) var(--pnl-ease, cubic-bezier(.16, 1, .3, 1));
+}
+.pnl-by:hover::before,
+.pnl-by:focus-visible::before { opacity: 1; }
+/* Invisible pad: the chip is 30px tall, its click target is 44px. */
+.pnl-by::after { content: ""; position: absolute; inset: -8px -2px; }
+.pnl-by__logo { width: 22px; height: 22px; }
+.pnl-by__text { display: inline-flex; align-items: baseline; gap: 5px; }
+.pnl-by__by {
+  font-family: var(--pnl-font-mono, "IBM Plex Mono", ui-monospace, "Consolas", monospace);
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--pnl-pb-muted);
+}
+.pnl-by__name { font-size: 12.5px; letter-spacing: -.005em; padding-block: 3px; }
+
+/* Page fade. Put it right before the band (or use <PoweredBy fade />): the end of
+   the page melts into the band's top colour and the rule's glow rises into it.
+   --pnl-fade-size sets the height. .pnl-fade--over lays it over the end of the
+   content above instead of adding height; it never takes clicks. */
+.pnl-fade {
+  display: block;
+  height: var(--pnl-fade-size, 96px);
+  background: linear-gradient(180deg, transparent, var(--pnl-pb-top));
+  pointer-events: none;
+}
+.pnl-fade--over { position: relative; z-index: 1; margin-top: calc(-1 * var(--pnl-fade-size, 96px)); }
+@supports (mask-image: linear-gradient(#000, #000)) or (-webkit-mask-image: linear-gradient(#000, #000)) {
+  .pnl-fade {
+    background:
+      var(--pnl-pb-grain),
+      radial-gradient(var(--pnl-pb-glow-w, 36%) 80% at 36% 100%, color-mix(in srgb, var(--pnl-link, #2563EB) var(--pnl-pb-glow-up), transparent), transparent 72%),
+      radial-gradient(var(--pnl-pb-glow-w, 36%) 80% at 64% 100%, color-mix(in srgb, var(--pnl-gold, #F2C94C) var(--pnl-pb-glow-up), transparent), transparent 72%),
+      var(--pnl-pb-top);
+    -webkit-mask-image: linear-gradient(180deg, transparent, rgba(0, 0, 0, .05) 22%, rgba(0, 0, 0, .24) 44%, rgba(0, 0, 0, .56) 64%, rgba(0, 0, 0, .86) 84%, #000);
+    mask-image: linear-gradient(180deg, transparent, rgba(0, 0, 0, .05) 22%, rgba(0, 0, 0, .24) 44%, rgba(0, 0, 0, .56) 64%, rgba(0, 0, 0, .86) 84%, #000);
+  }
+}
+
+@media (max-width: 400px) {
+  .pnl-powered { padding-inline: 8px; }
+  .pnl-powered__link { gap: 10px; padding-inline: 18px; }
+  .pnl-powered__by { letter-spacing: .16em; margin-right: -.16em; }
+}
+@media (max-width: 479px) {
+  .pnl-powered, .pnl-fade { --pnl-pb-glow-w: 60%; }
+  .pnl-by--collapse { gap: 0; padding: 0 3px; }
+  .pnl-by--collapse .pnl-by__text { display: none; }
+  .pnl-by--collapse::after { inset: -8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pnl-powered__link, .pnl-powered__link:hover, .pnl-by, .pnl-by:hover,
+  .pnl-powered__link::after, .pnl-by::before, .pnl-powered__name, .pnl-by__name { transition: none; }
+  .pnl-powered__link, .pnl-powered__link:hover, .pnl-by, .pnl-by:hover { background-position: 100% 0; }
+  .pnl-powered__link::after { transform: none; }
+}

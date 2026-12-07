@@ -1,0 +1,17 @@
+{
+  "name": "@pnl/brand",
+  "version": "1.5.2",
+  "private": true,
+  "type": "module",
+  "description": "PNL brand system, vendored build. Do not edit: re-copy from ProtoNodeLabs/pnl-brand.",
+  "exports": {
+    "./tokens.css": "./tokens/pnl-brand.css",
+    "./core.css": "./tokens/core.css",
+    "./tokens.json": "./tokens/tokens.json",
+    "./lockup.css": "./lockup/lockup.css",
+    "./powered-by.css": "./powered-by/powered-by.css",
+    "./surfaces.css": "./surfaces/surfaces.css",
+    "./react/PoweredBy": "./react/PoweredBy.tsx",
+    "./apps/*.css": "./tokens/apps/*.css"
+  }
+}

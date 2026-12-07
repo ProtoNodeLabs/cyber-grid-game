@@ -1,0 +1,614 @@
+/* PNL brand v1.5.2 (2026-12-06). Core theme: navy plus gold. Load this before any app file.
+   Generated from src/brand.mjs by scripts/build.mjs. Do not edit by hand. */
+
+:root {
+  --pnl-brand-version: "1.5.2";
+  --pnl-navy: #0C1B3A;
+  --pnl-navy-deep: #081120;
+  --pnl-navy-lift: #13264D;
+  --pnl-gold: #F2C94C;
+  --pnl-gold-light: #FFE08F;
+  --pnl-gold-gradient: linear-gradient(135deg, #F2C94C, #FFE08F);
+  --pnl-blue: #2563EB;
+  --pnl-blue-bright: #59AFF0;
+  --pnl-page: #F7F9FF;
+  --pnl-logo-ground: #010412;
+  --pnl-chrome: #0C1B3A;
+  --pnl-chrome-text: #EEF3FF;
+  --pnl-chrome-text-muted: #A9B6D3;
+  --pnl-font-display: "Sora", "Segoe UI", system-ui, sans-serif;
+  --pnl-font-body: "Public Sans", "Segoe UI", system-ui, sans-serif;
+  --pnl-font-mono: "IBM Plex Mono", ui-monospace, "Consolas", monospace;
+  --pnl-radius: 16px;
+  --pnl-radius-sm: 10px;
+  --pnl-notch: 18px 4px 18px 4px;
+  --pnl-notch-sm: 10px 3px 10px 3px;
+  --pnl-ease: cubic-bezier(.16, 1, .3, 1);
+  --pnl-dur-fast: 180ms;
+  --pnl-dur: 280ms;
+  --pnl-dur-slow: 420ms;
+  --pnl-chrome-accent: #F2C94C;
+}
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --pnl-bg: #F7F9FF;
+  --pnl-surface: #FFFFFF;
+  --pnl-surface-2: #EEF2FF;
+  --pnl-text: #0C1B3A;
+  --pnl-text-muted: #4A5568;
+  --pnl-border: #DDE3F4;
+  --pnl-success: #0F7548;
+  --pnl-danger: #B42318;
+  --pnl-warning: #8A5A00;
+  --pnl-accent: #0C1B3A;
+  --pnl-accent-hover: #162340;
+  --pnl-on-accent: #FFFFFF;
+  --pnl-accent-text: #0C1B3A;
+  --pnl-link: #2563EB;
+  --pnl-accent-soft: #EEF2FF;
+  --pnl-accent-soft-text: #0C1B3A;
+  --pnl-focus: #2563EB;
+  --pnl-seam: #F2C94C;
+  --pnl-accent-rgb: 12, 27, 58;
+  --app-chrome: #0C1B3A;
+  --app-chrome-gradient: linear-gradient(135deg, #0C1B3A 0%, #13264D 100%);
+  --app-chrome-end: #13264D;
+  --app-chrome-text: #FFFFFF;
+  --app-chrome-muted: #A9B6D3;
+  --app-chrome-accent: #F2C94C;
+  --app-tint: #EEF0F7;
+}
+
+@media (prefers-color-scheme: dark) {
+  :where(:root:not([data-theme])) {
+    color-scheme: dark;
+    --pnl-bg: #081120;
+    --pnl-surface: #0C1B3A;
+    --pnl-surface-2: #13264D;
+    --pnl-text: #EEF3FF;
+    --pnl-text-muted: #A9B6D3;
+    --pnl-border: #24365F;
+    --pnl-success: #4ADE80;
+    --pnl-danger: #FF9A8F;
+    --pnl-warning: #FBBF24;
+    --pnl-accent: #F2C94C;
+    --pnl-accent-hover: #FFE08F;
+    --pnl-on-accent: #0C1B3A;
+    --pnl-accent-text: #F2C94C;
+    --pnl-link: #59AFF0;
+    --pnl-accent-soft: #292B26;
+    --pnl-accent-soft-text: #F2C94C;
+    --pnl-focus: #F2C94C;
+    --pnl-seam: #F2C94C;
+    --pnl-accent-rgb: 242, 201, 76;
+    --app-chrome: #0C1B3A;
+    --app-chrome-gradient: linear-gradient(135deg, #0C1B3A 0%, #13264D 100%);
+    --app-chrome-end: #13264D;
+    --app-chrome-text: #FFFFFF;
+    --app-chrome-muted: #A9B6D3;
+    --app-chrome-accent: #F2C94C;
+    --app-tint: #0C1B3A;
+  }
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --pnl-bg: #081120;
+  --pnl-surface: #0C1B3A;
+  --pnl-surface-2: #13264D;
+  --pnl-text: #EEF3FF;
+  --pnl-text-muted: #A9B6D3;
+  --pnl-border: #24365F;
+  --pnl-success: #4ADE80;
+  --pnl-danger: #FF9A8F;
+  --pnl-warning: #FBBF24;
+  --pnl-accent: #F2C94C;
+  --pnl-accent-hover: #FFE08F;
+  --pnl-on-accent: #0C1B3A;
+  --pnl-accent-text: #F2C94C;
+  --pnl-link: #59AFF0;
+  --pnl-accent-soft: #292B26;
+  --pnl-accent-soft-text: #F2C94C;
+  --pnl-focus: #F2C94C;
+  --pnl-seam: #F2C94C;
+  --pnl-accent-rgb: 242, 201, 76;
+  --app-chrome: #0C1B3A;
+  --app-chrome-gradient: linear-gradient(135deg, #0C1B3A 0%, #13264D 100%);
+  --app-chrome-end: #13264D;
+  --app-chrome-text: #FFFFFF;
+  --app-chrome-muted: #A9B6D3;
+  --app-chrome-accent: #F2C94C;
+  --app-tint: #0C1B3A;
+}
+
+/* PNL brand v1.5.2 (2026-12-06). PNL-Timesheet: cyan identity. Load after core.css.
+   Generated from src/brand.mjs by scripts/build.mjs. Do not edit by hand. */
+
+[data-app="timesheet"] {
+  --app-name: "PNL-Timesheet";
+  --app-accent: #0774A3;
+  --app-accent-ink: #095984;
+  --app-accent-bright: #3FC8FF;
+  --app-accent-bright-hover: #6FD6FF;
+  --app-accent-soft: #E6F1F6;
+  --app-accent-soft-dark: #112E44;
+  --app-gradient: linear-gradient(135deg, #1386B7 0%, #0774A3 55%, #09527B 100%);
+  --pnl-chrome-accent: #3FC8FF;
+  --pnl-accent: #0774A3;
+  --pnl-accent-hover: #095984;
+  --pnl-on-accent: #FFFFFF;
+  --pnl-accent-text: #0774A3;
+  --pnl-link: #0774A3;
+  --pnl-accent-soft: #E6F1F6;
+  --pnl-accent-soft-text: #095984;
+  --pnl-focus: #0774A3;
+  --pnl-seam: #0774A3;
+  --pnl-accent-rgb: 7, 116, 163;
+  --app-chrome: #016A8E;
+  --app-chrome-gradient: linear-gradient(135deg, #016A8E 0%, #04709B 100%);
+  --app-chrome-end: #04709B;
+  --app-chrome-text: #FFFFFF;
+  --app-chrome-muted: #CDF1FF;
+  --app-chrome-accent: #62D2FF;
+  --app-tint: #EBF2FA;
+}
+
+@media (prefers-color-scheme: dark) {
+  :where(:root:not([data-theme])) [data-app="timesheet"],
+  :where(:root:not([data-theme]))[data-app="timesheet"] {
+    --pnl-accent: #3FC8FF;
+    --pnl-accent-hover: #6FD6FF;
+    --pnl-on-accent: #081120;
+    --pnl-accent-text: #3FC8FF;
+    --pnl-link: #3FC8FF;
+    --pnl-accent-soft: #112E44;
+    --pnl-accent-soft-text: #3FC8FF;
+    --pnl-focus: #3FC8FF;
+    --pnl-seam: #3FC8FF;
+    --pnl-accent-rgb: 63, 200, 255;
+    --app-chrome: #016A8E;
+    --app-chrome-gradient: linear-gradient(135deg, #016A8E 0%, #04709B 100%);
+    --app-chrome-end: #04709B;
+    --app-chrome-text: #FFFFFF;
+    --app-chrome-muted: #CDF1FF;
+    --app-chrome-accent: #62D2FF;
+    --app-tint: #0C2032;
+  }
+}
+
+[data-theme="dark"] [data-app="timesheet"],
+[data-app="timesheet"][data-theme="dark"],
+[data-app="timesheet"] [data-theme="dark"] {
+  --pnl-accent: #3FC8FF;
+  --pnl-accent-hover: #6FD6FF;
+  --pnl-on-accent: #081120;
+  --pnl-accent-text: #3FC8FF;
+  --pnl-link: #3FC8FF;
+  --pnl-accent-soft: #112E44;
+  --pnl-accent-soft-text: #3FC8FF;
+  --pnl-focus: #3FC8FF;
+  --pnl-seam: #3FC8FF;
+  --pnl-accent-rgb: 63, 200, 255;
+  --app-chrome: #016A8E;
+  --app-chrome-gradient: linear-gradient(135deg, #016A8E 0%, #04709B 100%);
+  --app-chrome-end: #04709B;
+  --app-chrome-text: #FFFFFF;
+  --app-chrome-muted: #CDF1FF;
+  --app-chrome-accent: #62D2FF;
+  --app-tint: #0C2032;
+}
+
+[data-app="timesheet"][data-theme="light"],
+[data-app="timesheet"] [data-theme="light"] {
+  --pnl-accent: #0774A3;
+  --pnl-accent-hover: #095984;
+  --pnl-on-accent: #FFFFFF;
+  --pnl-accent-text: #0774A3;
+  --pnl-link: #0774A3;
+  --pnl-accent-soft: #E6F1F6;
+  --pnl-accent-soft-text: #095984;
+  --pnl-focus: #0774A3;
+  --pnl-seam: #0774A3;
+  --pnl-accent-rgb: 7, 116, 163;
+  --app-chrome: #016A8E;
+  --app-chrome-gradient: linear-gradient(135deg, #016A8E 0%, #04709B 100%);
+  --app-chrome-end: #04709B;
+  --app-chrome-text: #FFFFFF;
+  --app-chrome-muted: #CDF1FF;
+  --app-chrome-accent: #62D2FF;
+  --app-tint: #EBF2FA;
+}
+
+/* PNL brand v1.5.2 (2026-12-06). PNL-Inventory: green identity. Load after core.css.
+   Generated from src/brand.mjs by scripts/build.mjs. Do not edit by hand. */
+
+[data-app="inventory"] {
+  --app-name: "PNL-Inventory";
+  --app-accent: #0F7A4D;
+  --app-accent-ink: #0E5E47;
+  --app-accent-bright: #34D399;
+  --app-accent-bright-hover: #67DEB3;
+  --app-accent-soft: #E7F2ED;
+  --app-accent-soft-dark: #0F3033;
+  --app-gradient: linear-gradient(135deg, #178E5E 0%, #0F7A4D 55%, #0E5646 100%);
+  --pnl-chrome-accent: #34D399;
+  --pnl-accent: #0F7A4D;
+  --pnl-accent-hover: #0E5E47;
+  --pnl-on-accent: #FFFFFF;
+  --pnl-accent-text: #0F7A4D;
+  --pnl-link: #0F7A4D;
+  --pnl-accent-soft: #E7F2ED;
+  --pnl-accent-soft-text: #0E5E47;
+  --pnl-focus: #0F7A4D;
+  --pnl-seam: #0F7A4D;
+  --pnl-accent-rgb: 15, 122, 77;
+  --app-chrome: #0B5D3B;
+  --app-chrome-gradient: linear-gradient(135deg, #0B5D3B 0%, #0D6E46 100%);
+  --app-chrome-end: #0D6E46;
+  --app-chrome-text: #FFFFFF;
+  --app-chrome-muted: #A4EBD1;
+  --app-chrome-accent: #34D399;
+  --app-tint: #EBF3F6;
+}
+
+@media (prefers-color-scheme: dark) {
+  :where(:root:not([data-theme])) [data-app="inventory"],
+  :where(:root:not([data-theme]))[data-app="inventory"] {
+    --pnl-accent: #34D399;
+    --pnl-accent-hover: #67DEB3;
+    --pnl-on-accent: #081120;
+    --pnl-accent-text: #34D399;
+    --pnl-link: #34D399;
+    --pnl-accent-soft: #0F3033;
+    --pnl-accent-soft-text: #34D399;
+    --pnl-focus: #34D399;
+    --pnl-seam: #34D399;
+    --pnl-accent-rgb: 52, 211, 153;
+    --app-chrome: #0B5D3B;
+    --app-chrome-gradient: linear-gradient(135deg, #0B5D3B 0%, #0D6E46 100%);
+    --app-chrome-end: #0D6E46;
+    --app-chrome-text: #FFFFFF;
+    --app-chrome-muted: #A4EBD1;
+    --app-chrome-accent: #34D399;
+    --app-tint: #0C212A;
+  }
+}
+
+[data-theme="dark"] [data-app="inventory"],
+[data-app="inventory"][data-theme="dark"],
+[data-app="inventory"] [data-theme="dark"] {
+  --pnl-accent: #34D399;
+  --pnl-accent-hover: #67DEB3;
+  --pnl-on-accent: #081120;
+  --pnl-accent-text: #34D399;
+  --pnl-link: #34D399;
+  --pnl-accent-soft: #0F3033;
+  --pnl-accent-soft-text: #34D399;
+  --pnl-focus: #34D399;
+  --pnl-seam: #34D399;
+  --pnl-accent-rgb: 52, 211, 153;
+  --app-chrome: #0B5D3B;
+  --app-chrome-gradient: linear-gradient(135deg, #0B5D3B 0%, #0D6E46 100%);
+  --app-chrome-end: #0D6E46;
+  --app-chrome-text: #FFFFFF;
+  --app-chrome-muted: #A4EBD1;
+  --app-chrome-accent: #34D399;
+  --app-tint: #0C212A;
+}
+
+[data-app="inventory"][data-theme="light"],
+[data-app="inventory"] [data-theme="light"] {
+  --pnl-accent: #0F7A4D;
+  --pnl-accent-hover: #0E5E47;
+  --pnl-on-accent: #FFFFFF;
+  --pnl-accent-text: #0F7A4D;
+  --pnl-link: #0F7A4D;
+  --pnl-accent-soft: #E7F2ED;
+  --pnl-accent-soft-text: #0E5E47;
+  --pnl-focus: #0F7A4D;
+  --pnl-seam: #0F7A4D;
+  --pnl-accent-rgb: 15, 122, 77;
+  --app-chrome: #0B5D3B;
+  --app-chrome-gradient: linear-gradient(135deg, #0B5D3B 0%, #0D6E46 100%);
+  --app-chrome-end: #0D6E46;
+  --app-chrome-text: #FFFFFF;
+  --app-chrome-muted: #A4EBD1;
+  --app-chrome-accent: #34D399;
+  --app-tint: #EBF3F6;
+}
+
+/* PNL brand v1.5.2 (2026-12-06). PNL-Scheduler: rose identity. Load after core.css.
+   Generated from src/brand.mjs by scripts/build.mjs. Do not edit by hand. */
+
+[data-app="scheduler"] {
+  --app-name: "PNL-Scheduler";
+  --app-accent: #BE185D;
+  --app-accent-ink: #891953;
+  --app-accent-bright: #F472B6;
+  --app-accent-bright-hover: #F795C8;
+  --app-accent-soft: #F9E8EF;
+  --app-accent-soft-dark: #2E2138;
+  --app-gradient: linear-gradient(135deg, #CA2C71 0%, #BE185D 55%, #7A1950 100%);
+  --pnl-chrome-accent: #F472B6;
+  --pnl-accent: #BE185D;
+  --pnl-accent-hover: #891953;
+  --pnl-on-accent: #FFFFFF;
+  --pnl-accent-text: #BE185D;
+  --pnl-link: #BE185D;
+  --pnl-accent-soft: #F9E8EF;
+  --pnl-accent-soft-text: #891953;
+  --pnl-focus: #BE185D;
+  --pnl-seam: #BE185D;
+  --pnl-accent-rgb: 190, 24, 93;
+  --app-chrome: #8A1146;
+  --app-chrome-gradient: linear-gradient(135deg, #8A1146 0%, #A91554 100%);
+  --app-chrome-end: #A91554;
+  --app-chrome-text: #FFFFFF;
+  --app-chrome-muted: #FABEDD;
+  --app-chrome-accent: #F68BC3;
+  --app-tint: #F4EEF7;
+}
+
+@media (prefers-color-scheme: dark) {
+  :where(:root:not([data-theme])) [data-app="scheduler"],
+  :where(:root:not([data-theme]))[data-app="scheduler"] {
+    --pnl-accent: #F472B6;
+    --pnl-accent-hover: #F795C8;
+    --pnl-on-accent: #081120;
+    --pnl-accent-text: #F472B6;
+    --pnl-link: #F472B6;
+    --pnl-accent-soft: #2E2138;
+    --pnl-accent-soft-text: #F472B6;
+    --pnl-focus: #F472B6;
+    --pnl-seam: #F472B6;
+    --pnl-accent-rgb: 244, 114, 182;
+    --app-chrome: #8A1146;
+    --app-chrome-gradient: linear-gradient(135deg, #8A1146 0%, #A91554 100%);
+    --app-chrome-end: #A91554;
+    --app-chrome-text: #FFFFFF;
+    --app-chrome-muted: #FABEDD;
+    --app-chrome-accent: #F68BC3;
+    --app-tint: #1B192C;
+  }
+}
+
+[data-theme="dark"] [data-app="scheduler"],
+[data-app="scheduler"][data-theme="dark"],
+[data-app="scheduler"] [data-theme="dark"] {
+  --pnl-accent: #F472B6;
+  --pnl-accent-hover: #F795C8;
+  --pnl-on-accent: #081120;
+  --pnl-accent-text: #F472B6;
+  --pnl-link: #F472B6;
+  --pnl-accent-soft: #2E2138;
+  --pnl-accent-soft-text: #F472B6;
+  --pnl-focus: #F472B6;
+  --pnl-seam: #F472B6;
+  --pnl-accent-rgb: 244, 114, 182;
+  --app-chrome: #8A1146;
+  --app-chrome-gradient: linear-gradient(135deg, #8A1146 0%, #A91554 100%);
+  --app-chrome-end: #A91554;
+  --app-chrome-text: #FFFFFF;
+  --app-chrome-muted: #FABEDD;
+  --app-chrome-accent: #F68BC3;
+  --app-tint: #1B192C;
+}
+
+[data-app="scheduler"][data-theme="light"],
+[data-app="scheduler"] [data-theme="light"] {
+  --pnl-accent: #BE185D;
+  --pnl-accent-hover: #891953;
+  --pnl-on-accent: #FFFFFF;
+  --pnl-accent-text: #BE185D;
+  --pnl-link: #BE185D;
+  --pnl-accent-soft: #F9E8EF;
+  --pnl-accent-soft-text: #891953;
+  --pnl-focus: #BE185D;
+  --pnl-seam: #BE185D;
+  --pnl-accent-rgb: 190, 24, 93;
+  --app-chrome: #8A1146;
+  --app-chrome-gradient: linear-gradient(135deg, #8A1146 0%, #A91554 100%);
+  --app-chrome-end: #A91554;
+  --app-chrome-text: #FFFFFF;
+  --app-chrome-muted: #FABEDD;
+  --app-chrome-accent: #F68BC3;
+  --app-tint: #F4EEF7;
+}
+
+/* PNL brand v1.5.2 (2026-12-06). PNL-Learn: violet identity. Load after core.css.
+   Generated from src/brand.mjs by scripts/build.mjs. Do not edit by hand. */
+
+[data-app="learn"] {
+  --app-name: "PNL-Learn";
+  --app-accent: #6D3FD9;
+  --app-accent-ink: #5034A9;
+  --app-accent-bright: #A78BFA;
+  --app-accent-bright-hover: #BDA8FB;
+  --app-accent-soft: #F0ECFB;
+  --app-accent-soft-dark: #212543;
+  --app-gradient: linear-gradient(135deg, #7A50E0 0%, #6D3FD9 55%, #48319D 100%);
+  --pnl-chrome-accent: #A78BFA;
+  --pnl-accent: #6D3FD9;
+  --pnl-accent-hover: #5034A9;
+  --pnl-on-accent: #FFFFFF;
+  --pnl-accent-text: #6D3FD9;
+  --pnl-link: #6D3FD9;
+  --pnl-accent-soft: #F0ECFB;
+  --pnl-accent-soft-text: #5034A9;
+  --pnl-focus: #6D3FD9;
+  --pnl-seam: #6D3FD9;
+  --pnl-accent-rgb: 109, 63, 217;
+  --app-chrome: #4321A0;
+  --app-chrome-gradient: linear-gradient(135deg, #4321A0 0%, #5C33C2 100%);
+  --app-chrome-end: #5C33C2;
+  --app-chrome-text: #FFFFFF;
+  --app-chrome-muted: #CFBFFC;
+  --app-chrome-accent: #B097FB;
+  --app-tint: #F0F0FD;
+}
+
+@media (prefers-color-scheme: dark) {
+  :where(:root:not([data-theme])) [data-app="learn"],
+  :where(:root:not([data-theme]))[data-app="learn"] {
+    --pnl-accent: #A78BFA;
+    --pnl-accent-hover: #BDA8FB;
+    --pnl-on-accent: #081120;
+    --pnl-accent-text: #A78BFA;
+    --pnl-link: #A78BFA;
+    --pnl-accent-soft: #212543;
+    --pnl-accent-soft-text: #A78BFA;
+    --pnl-focus: #A78BFA;
+    --pnl-seam: #A78BFA;
+    --pnl-accent-rgb: 167, 139, 250;
+    --app-chrome: #4321A0;
+    --app-chrome-gradient: linear-gradient(135deg, #4321A0 0%, #5C33C2 100%);
+    --app-chrome-end: #5C33C2;
+    --app-chrome-text: #FFFFFF;
+    --app-chrome-muted: #CFBFFC;
+    --app-chrome-accent: #B097FB;
+    --app-tint: #151B31;
+  }
+}
+
+[data-theme="dark"] [data-app="learn"],
+[data-app="learn"][data-theme="dark"],
+[data-app="learn"] [data-theme="dark"] {
+  --pnl-accent: #A78BFA;
+  --pnl-accent-hover: #BDA8FB;
+  --pnl-on-accent: #081120;
+  --pnl-accent-text: #A78BFA;
+  --pnl-link: #A78BFA;
+  --pnl-accent-soft: #212543;
+  --pnl-accent-soft-text: #A78BFA;
+  --pnl-focus: #A78BFA;
+  --pnl-seam: #A78BFA;
+  --pnl-accent-rgb: 167, 139, 250;
+  --app-chrome: #4321A0;
+  --app-chrome-gradient: linear-gradient(135deg, #4321A0 0%, #5C33C2 100%);
+  --app-chrome-end: #5C33C2;
+  --app-chrome-text: #FFFFFF;
+  --app-chrome-muted: #CFBFFC;
+  --app-chrome-accent: #B097FB;
+  --app-tint: #151B31;
+}
+
+[data-app="learn"][data-theme="light"],
+[data-app="learn"] [data-theme="light"] {
+  --pnl-accent: #6D3FD9;
+  --pnl-accent-hover: #5034A9;
+  --pnl-on-accent: #FFFFFF;
+  --pnl-accent-text: #6D3FD9;
+  --pnl-link: #6D3FD9;
+  --pnl-accent-soft: #F0ECFB;
+  --pnl-accent-soft-text: #5034A9;
+  --pnl-focus: #6D3FD9;
+  --pnl-seam: #6D3FD9;
+  --pnl-accent-rgb: 109, 63, 217;
+  --app-chrome: #4321A0;
+  --app-chrome-gradient: linear-gradient(135deg, #4321A0 0%, #5C33C2 100%);
+  --app-chrome-end: #5C33C2;
+  --app-chrome-text: #FFFFFF;
+  --app-chrome-muted: #CFBFFC;
+  --app-chrome-accent: #B097FB;
+  --app-tint: #F0F0FD;
+}
+
+/* PNL brand v1.5.2 (2026-12-06). PNL-Ops: blue identity. Load after core.css.
+   Generated from src/brand.mjs by scripts/build.mjs. Do not edit by hand. */
+
+[data-app="ops"] {
+  --app-name: "PNL-Ops";
+  --app-accent: #2563EB;
+  --app-accent-ink: #1E4DB6;
+  --app-accent-bright: #6CA6FF;
+  --app-accent-bright-hover: #91BCFF;
+  --app-accent-soft: #E9EFFD;
+  --app-accent-soft-dark: #182944;
+  --app-gradient: linear-gradient(135deg, #3572EF 0%, #2563EB 55%, #1C48A8 100%);
+  --pnl-chrome-accent: #6CA6FF;
+  --pnl-accent: #2563EB;
+  --pnl-accent-hover: #1E4DB6;
+  --pnl-on-accent: #FFFFFF;
+  --pnl-accent-text: #2563EB;
+  --pnl-link: #2563EB;
+  --pnl-accent-soft: #E9EFFD;
+  --pnl-accent-soft-text: #1E4DB6;
+  --pnl-focus: #2563EB;
+  --pnl-seam: #2563EB;
+  --pnl-accent-rgb: 37, 99, 235;
+  --app-chrome: #1E46BE;
+  --app-chrome-gradient: linear-gradient(135deg, #1E46BE 0%, #2257D9 100%);
+  --app-chrome-end: #2257D9;
+  --app-chrome-text: #FFFFFF;
+  --app-chrome-muted: #CDE1FF;
+  --app-chrome-accent: #94BEFF;
+  --app-tint: #EDF2FE;
+}
+
+@media (prefers-color-scheme: dark) {
+  :where(:root:not([data-theme])) [data-app="ops"],
+  :where(:root:not([data-theme]))[data-app="ops"] {
+    --pnl-accent: #6CA6FF;
+    --pnl-accent-hover: #91BCFF;
+    --pnl-on-accent: #081120;
+    --pnl-accent-text: #6CA6FF;
+    --pnl-link: #6CA6FF;
+    --pnl-accent-soft: #182944;
+    --pnl-accent-soft-text: #6CA6FF;
+    --pnl-focus: #6CA6FF;
+    --pnl-seam: #6CA6FF;
+    --pnl-accent-rgb: 108, 166, 255;
+    --app-chrome: #1E46BE;
+    --app-chrome-gradient: linear-gradient(135deg, #1E46BE 0%, #2257D9 100%);
+    --app-chrome-end: #2257D9;
+    --app-chrome-text: #FFFFFF;
+    --app-chrome-muted: #CDE1FF;
+    --app-chrome-accent: #94BEFF;
+    --app-tint: #101D32;
+  }
+}
+
+[data-theme="dark"] [data-app="ops"],
+[data-app="ops"][data-theme="dark"],
+[data-app="ops"] [data-theme="dark"] {
+  --pnl-accent: #6CA6FF;
+  --pnl-accent-hover: #91BCFF;
+  --pnl-on-accent: #081120;
+  --pnl-accent-text: #6CA6FF;
+  --pnl-link: #6CA6FF;
+  --pnl-accent-soft: #182944;
+  --pnl-accent-soft-text: #6CA6FF;
+  --pnl-focus: #6CA6FF;
+  --pnl-seam: #6CA6FF;
+  --pnl-accent-rgb: 108, 166, 255;
+  --app-chrome: #1E46BE;
+  --app-chrome-gradient: linear-gradient(135deg, #1E46BE 0%, #2257D9 100%);
+  --app-chrome-end: #2257D9;
+  --app-chrome-text: #FFFFFF;
+  --app-chrome-muted: #CDE1FF;
+  --app-chrome-accent: #94BEFF;
+  --app-tint: #101D32;
+}
+
+[data-app="ops"][data-theme="light"],
+[data-app="ops"] [data-theme="light"] {
+  --pnl-accent: #2563EB;
+  --pnl-accent-hover: #1E4DB6;
+  --pnl-on-accent: #FFFFFF;
+  --pnl-accent-text: #2563EB;
+  --pnl-link: #2563EB;
+  --pnl-accent-soft: #E9EFFD;
+  --pnl-accent-soft-text: #1E4DB6;
+  --pnl-focus: #2563EB;
+  --pnl-seam: #2563EB;
+  --pnl-accent-rgb: 37, 99, 235;
+  --app-chrome: #1E46BE;
+  --app-chrome-gradient: linear-gradient(135deg, #1E46BE 0%, #2257D9 100%);
+  --app-chrome-end: #2257D9;
+  --app-chrome-text: #FFFFFF;
+  --app-chrome-muted: #CDE1FF;
+  --app-chrome-accent: #94BEFF;
+  --app-tint: #EDF2FE;
+}

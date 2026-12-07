@@ -1,0 +1,4203 @@
+{
+  "standard": "WCAG 2.x AA, 4.5:1",
+  "version": "1.5.2",
+  "pairs": [
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "body text",
+      "fg": "#0C1B3A",
+      "bg": "#F7F9FF",
+      "ratio": 16.17,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "muted text",
+      "fg": "#4A5568",
+      "bg": "#F7F9FF",
+      "ratio": 7.14,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "success text",
+      "fg": "#0F7548",
+      "bg": "#F7F9FF",
+      "ratio": 5.45,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "danger text",
+      "fg": "#B42318",
+      "bg": "#F7F9FF",
+      "ratio": 6.24,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "warning text",
+      "fg": "#8A5A00",
+      "bg": "#F7F9FF",
+      "ratio": 5.63,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "body text",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "muted text",
+      "fg": "#4A5568",
+      "bg": "#FFFFFF",
+      "ratio": 7.52,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "success text",
+      "fg": "#0F7548",
+      "bg": "#FFFFFF",
+      "ratio": 5.74,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "danger text",
+      "fg": "#B42318",
+      "bg": "#FFFFFF",
+      "ratio": 6.57,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "warning text",
+      "fg": "#8A5A00",
+      "bg": "#FFFFFF",
+      "ratio": 5.92,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "body text",
+      "fg": "#0C1B3A",
+      "bg": "#EEF2FF",
+      "ratio": 15.22,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "muted text",
+      "fg": "#4A5568",
+      "bg": "#EEF2FF",
+      "ratio": 6.73,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "success text",
+      "fg": "#0F7548",
+      "bg": "#EEF2FF",
+      "ratio": 5.13,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "danger text",
+      "fg": "#B42318",
+      "bg": "#EEF2FF",
+      "ratio": 5.87,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "warning text",
+      "fg": "#8A5A00",
+      "bg": "#EEF2FF",
+      "ratio": 5.3,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "button text on accent fill",
+      "fg": "#FFFFFF",
+      "bg": "#0C1B3A",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "button text on hover fill",
+      "fg": "#FFFFFF",
+      "bg": "#162340",
+      "ratio": 15.57,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "accent text on page",
+      "fg": "#0C1B3A",
+      "bg": "#F7F9FF",
+      "ratio": 16.17,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "accent text on surface",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "accent text on raised surface",
+      "fg": "#0C1B3A",
+      "bg": "#EEF2FF",
+      "ratio": 15.22,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "link on page",
+      "fg": "#2563EB",
+      "bg": "#F7F9FF",
+      "ratio": 4.9,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "link on surface",
+      "fg": "#2563EB",
+      "bg": "#FFFFFF",
+      "ratio": 5.16,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "link on raised surface",
+      "fg": "#2563EB",
+      "bg": "#EEF2FF",
+      "ratio": 4.62,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "chip text on soft tint",
+      "fg": "#0C1B3A",
+      "bg": "#EEF2FF",
+      "ratio": 15.22,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "body text on app tint",
+      "fg": "#0C1B3A",
+      "bg": "#EEF0F7",
+      "ratio": 14.95,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "muted text on app tint",
+      "fg": "#4A5568",
+      "bg": "#EEF0F7",
+      "ratio": 6.6,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "accent text on app tint",
+      "fg": "#0C1B3A",
+      "bg": "#EEF0F7",
+      "ratio": 14.95,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "light",
+      "use": "link on app tint",
+      "fg": "#2563EB",
+      "bg": "#EEF0F7",
+      "ratio": 4.53,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "body text",
+      "fg": "#EEF3FF",
+      "bg": "#081120",
+      "ratio": 17,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "muted text",
+      "fg": "#A9B6D3",
+      "bg": "#081120",
+      "ratio": 9.28,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "success text",
+      "fg": "#4ADE80",
+      "bg": "#081120",
+      "ratio": 10.84,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "danger text",
+      "fg": "#FF9A8F",
+      "bg": "#081120",
+      "ratio": 9.24,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "warning text",
+      "fg": "#FBBF24",
+      "bg": "#081120",
+      "ratio": 11.31,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "body text",
+      "fg": "#EEF3FF",
+      "bg": "#0C1B3A",
+      "ratio": 15.32,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "muted text",
+      "fg": "#A9B6D3",
+      "bg": "#0C1B3A",
+      "ratio": 8.36,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "success text",
+      "fg": "#4ADE80",
+      "bg": "#0C1B3A",
+      "ratio": 9.77,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "danger text",
+      "fg": "#FF9A8F",
+      "bg": "#0C1B3A",
+      "ratio": 8.32,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "warning text",
+      "fg": "#FBBF24",
+      "bg": "#0C1B3A",
+      "ratio": 10.19,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "body text",
+      "fg": "#EEF3FF",
+      "bg": "#13264D",
+      "ratio": 13.38,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "muted text",
+      "fg": "#A9B6D3",
+      "bg": "#13264D",
+      "ratio": 7.3,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "success text",
+      "fg": "#4ADE80",
+      "bg": "#13264D",
+      "ratio": 8.53,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "danger text",
+      "fg": "#FF9A8F",
+      "bg": "#13264D",
+      "ratio": 7.27,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "warning text",
+      "fg": "#FBBF24",
+      "bg": "#13264D",
+      "ratio": 8.9,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "button text on accent fill",
+      "fg": "#0C1B3A",
+      "bg": "#F2C94C",
+      "ratio": 10.72,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "button text on hover fill",
+      "fg": "#0C1B3A",
+      "bg": "#FFE08F",
+      "ratio": 13.22,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "accent text on page",
+      "fg": "#F2C94C",
+      "bg": "#081120",
+      "ratio": 11.9,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "accent text on surface",
+      "fg": "#F2C94C",
+      "bg": "#0C1B3A",
+      "ratio": 10.72,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "accent text on raised surface",
+      "fg": "#F2C94C",
+      "bg": "#13264D",
+      "ratio": 9.37,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "link on page",
+      "fg": "#59AFF0",
+      "bg": "#081120",
+      "ratio": 7.93,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "link on surface",
+      "fg": "#59AFF0",
+      "bg": "#0C1B3A",
+      "ratio": 7.14,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "link on raised surface",
+      "fg": "#59AFF0",
+      "bg": "#13264D",
+      "ratio": 6.24,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "chip text on soft tint",
+      "fg": "#F2C94C",
+      "bg": "#292B26",
+      "ratio": 9.01,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "body text on app tint",
+      "fg": "#EEF3FF",
+      "bg": "#0C1B3A",
+      "ratio": 15.32,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "muted text on app tint",
+      "fg": "#A9B6D3",
+      "bg": "#0C1B3A",
+      "ratio": 8.36,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "accent text on app tint",
+      "fg": "#F2C94C",
+      "bg": "#0C1B3A",
+      "ratio": 10.72,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "dark",
+      "use": "link on app tint",
+      "fg": "#59AFF0",
+      "bg": "#0C1B3A",
+      "ratio": 7.14,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "app-chrome",
+      "use": "white text on app chrome",
+      "fg": "#FFFFFF",
+      "bg": "#0C1B3A",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "app-chrome",
+      "use": "white text on app chrome gradient end",
+      "fg": "#FFFFFF",
+      "bg": "#13264D",
+      "ratio": 14.87,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "app-chrome",
+      "use": "muted text on app chrome",
+      "fg": "#A9B6D3",
+      "bg": "#0C1B3A",
+      "ratio": 8.36,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "app-chrome",
+      "use": "muted text on app chrome gradient end",
+      "fg": "#A9B6D3",
+      "bg": "#13264D",
+      "ratio": 7.3,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "app-chrome",
+      "use": "active nav indicator on app chrome",
+      "fg": "#F2C94C",
+      "bg": "#0C1B3A",
+      "min": 3,
+      "ratio": 10.72,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "app-chrome",
+      "use": "active nav indicator on app chrome gradient end",
+      "fg": "#F2C94C",
+      "bg": "#13264D",
+      "min": 3,
+      "ratio": 9.37,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "chrome",
+      "use": "nav text on navy band",
+      "fg": "#EEF3FF",
+      "bg": "#0C1B3A",
+      "ratio": 15.32,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "chrome",
+      "use": "nav muted text on navy band",
+      "fg": "#A9B6D3",
+      "bg": "#0C1B3A",
+      "ratio": 8.36,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "chrome",
+      "use": "gold text on navy band",
+      "fg": "#F2C94C",
+      "bg": "#0C1B3A",
+      "ratio": 10.72,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "chrome",
+      "use": "navy text on gold",
+      "fg": "#0C1B3A",
+      "bg": "#F2C94C",
+      "ratio": 10.72,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "chrome",
+      "use": "navy text on light gold",
+      "fg": "#0C1B3A",
+      "bg": "#FFE08F",
+      "ratio": 13.22,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "email",
+      "use": "white text on logo ground",
+      "fg": "#FFFFFF",
+      "bg": "#010412",
+      "ratio": 20.44,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "email",
+      "use": "muted text on logo ground",
+      "fg": "#A9B6D3",
+      "bg": "#010412",
+      "ratio": 10.04,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "light",
+      "use": "button text on accent fill",
+      "fg": "#FFFFFF",
+      "bg": "#0774A3",
+      "ratio": 5.2,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "light",
+      "use": "button text on hover fill",
+      "fg": "#FFFFFF",
+      "bg": "#095984",
+      "ratio": 7.57,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "light",
+      "use": "accent text on page",
+      "fg": "#0774A3",
+      "bg": "#F7F9FF",
+      "ratio": 4.94,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "light",
+      "use": "accent text on surface",
+      "fg": "#0774A3",
+      "bg": "#FFFFFF",
+      "ratio": 5.2,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "light",
+      "use": "accent text on raised surface",
+      "fg": "#0774A3",
+      "bg": "#EEF2FF",
+      "ratio": 4.65,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "light",
+      "use": "link on page",
+      "fg": "#0774A3",
+      "bg": "#F7F9FF",
+      "ratio": 4.94,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "light",
+      "use": "link on surface",
+      "fg": "#0774A3",
+      "bg": "#FFFFFF",
+      "ratio": 5.2,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "light",
+      "use": "link on raised surface",
+      "fg": "#0774A3",
+      "bg": "#EEF2FF",
+      "ratio": 4.65,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "light",
+      "use": "chip text on soft tint",
+      "fg": "#095984",
+      "bg": "#E6F1F6",
+      "ratio": 6.58,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "light",
+      "use": "body text on app tint",
+      "fg": "#0C1B3A",
+      "bg": "#EBF2FA",
+      "ratio": 15.09,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "light",
+      "use": "muted text on app tint",
+      "fg": "#4A5568",
+      "bg": "#EBF2FA",
+      "ratio": 6.67,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "light",
+      "use": "accent text on app tint",
+      "fg": "#0774A3",
+      "bg": "#EBF2FA",
+      "ratio": 4.61,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "light",
+      "use": "link on app tint",
+      "fg": "#0774A3",
+      "bg": "#EBF2FA",
+      "ratio": 4.61,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "dark",
+      "use": "button text on accent fill",
+      "fg": "#081120",
+      "bg": "#3FC8FF",
+      "ratio": 9.82,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "dark",
+      "use": "button text on hover fill",
+      "fg": "#081120",
+      "bg": "#6FD6FF",
+      "ratio": 11.46,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "dark",
+      "use": "accent text on page",
+      "fg": "#3FC8FF",
+      "bg": "#081120",
+      "ratio": 9.82,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "dark",
+      "use": "accent text on surface",
+      "fg": "#3FC8FF",
+      "bg": "#0C1B3A",
+      "ratio": 8.85,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "dark",
+      "use": "accent text on raised surface",
+      "fg": "#3FC8FF",
+      "bg": "#13264D",
+      "ratio": 7.73,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "dark",
+      "use": "link on page",
+      "fg": "#3FC8FF",
+      "bg": "#081120",
+      "ratio": 9.82,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "dark",
+      "use": "link on surface",
+      "fg": "#3FC8FF",
+      "bg": "#0C1B3A",
+      "ratio": 8.85,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "dark",
+      "use": "link on raised surface",
+      "fg": "#3FC8FF",
+      "bg": "#13264D",
+      "ratio": 7.73,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "dark",
+      "use": "chip text on soft tint",
+      "fg": "#3FC8FF",
+      "bg": "#112E44",
+      "ratio": 7.28,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "dark",
+      "use": "body text on app tint",
+      "fg": "#EEF3FF",
+      "bg": "#0C2032",
+      "ratio": 14.9,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "dark",
+      "use": "muted text on app tint",
+      "fg": "#A9B6D3",
+      "bg": "#0C2032",
+      "ratio": 8.13,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "dark",
+      "use": "accent text on app tint",
+      "fg": "#3FC8FF",
+      "bg": "#0C2032",
+      "ratio": 8.6,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "dark",
+      "use": "link on app tint",
+      "fg": "#3FC8FF",
+      "bg": "#0C2032",
+      "ratio": 8.6,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "app-chrome",
+      "use": "white text on app chrome",
+      "fg": "#FFFFFF",
+      "bg": "#016A8E",
+      "ratio": 6.08,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "app-chrome",
+      "use": "white text on app chrome gradient end",
+      "fg": "#FFFFFF",
+      "bg": "#04709B",
+      "ratio": 5.53,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "app-chrome",
+      "use": "muted text on app chrome",
+      "fg": "#CDF1FF",
+      "bg": "#016A8E",
+      "ratio": 5.1,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "app-chrome",
+      "use": "muted text on app chrome gradient end",
+      "fg": "#CDF1FF",
+      "bg": "#04709B",
+      "ratio": 4.64,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "app-chrome",
+      "use": "active nav indicator on app chrome",
+      "fg": "#62D2FF",
+      "bg": "#016A8E",
+      "min": 3,
+      "ratio": 3.52,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "app-chrome",
+      "use": "active nav indicator on app chrome gradient end",
+      "fg": "#62D2FF",
+      "bg": "#04709B",
+      "min": 3,
+      "ratio": 3.2,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "chrome",
+      "use": "app name on navy band",
+      "fg": "#3FC8FF",
+      "bg": "#0C1B3A",
+      "ratio": 8.85,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "email",
+      "use": "app name on logo ground",
+      "fg": "#3FC8FF",
+      "bg": "#010412",
+      "ratio": 10.62,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "email",
+      "use": "email button text",
+      "fg": "#FFFFFF",
+      "bg": "#0774A3",
+      "ratio": 5.2,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "email",
+      "use": "email link on white",
+      "fg": "#0774A3",
+      "bg": "#FFFFFF",
+      "ratio": 5.2,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "light",
+      "use": "button text on accent fill",
+      "fg": "#FFFFFF",
+      "bg": "#0F7A4D",
+      "ratio": 5.36,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "light",
+      "use": "button text on hover fill",
+      "fg": "#FFFFFF",
+      "bg": "#0E5E47",
+      "ratio": 7.74,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "light",
+      "use": "accent text on page",
+      "fg": "#0F7A4D",
+      "bg": "#F7F9FF",
+      "ratio": 5.1,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "light",
+      "use": "accent text on surface",
+      "fg": "#0F7A4D",
+      "bg": "#FFFFFF",
+      "ratio": 5.36,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "light",
+      "use": "accent text on raised surface",
+      "fg": "#0F7A4D",
+      "bg": "#EEF2FF",
+      "ratio": 4.8,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "light",
+      "use": "link on page",
+      "fg": "#0F7A4D",
+      "bg": "#F7F9FF",
+      "ratio": 5.1,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "light",
+      "use": "link on surface",
+      "fg": "#0F7A4D",
+      "bg": "#FFFFFF",
+      "ratio": 5.36,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "light",
+      "use": "link on raised surface",
+      "fg": "#0F7A4D",
+      "bg": "#EEF2FF",
+      "ratio": 4.8,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "light",
+      "use": "chip text on soft tint",
+      "fg": "#0E5E47",
+      "bg": "#E7F2ED",
+      "ratio": 6.75,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "light",
+      "use": "body text on app tint",
+      "fg": "#0C1B3A",
+      "bg": "#EBF3F6",
+      "ratio": 15.14,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "light",
+      "use": "muted text on app tint",
+      "fg": "#4A5568",
+      "bg": "#EBF3F6",
+      "ratio": 6.69,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "light",
+      "use": "accent text on app tint",
+      "fg": "#0F7A4D",
+      "bg": "#EBF3F6",
+      "ratio": 4.77,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "light",
+      "use": "link on app tint",
+      "fg": "#0F7A4D",
+      "bg": "#EBF3F6",
+      "ratio": 4.77,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "dark",
+      "use": "button text on accent fill",
+      "fg": "#081120",
+      "bg": "#34D399",
+      "ratio": 9.82,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "dark",
+      "use": "button text on hover fill",
+      "fg": "#081120",
+      "bg": "#67DEB3",
+      "ratio": 11.4,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "dark",
+      "use": "accent text on page",
+      "fg": "#34D399",
+      "bg": "#081120",
+      "ratio": 9.82,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "dark",
+      "use": "accent text on surface",
+      "fg": "#34D399",
+      "bg": "#0C1B3A",
+      "ratio": 8.85,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "dark",
+      "use": "accent text on raised surface",
+      "fg": "#34D399",
+      "bg": "#13264D",
+      "ratio": 7.73,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "dark",
+      "use": "link on page",
+      "fg": "#34D399",
+      "bg": "#081120",
+      "ratio": 9.82,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "dark",
+      "use": "link on surface",
+      "fg": "#34D399",
+      "bg": "#0C1B3A",
+      "ratio": 8.85,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "dark",
+      "use": "link on raised surface",
+      "fg": "#34D399",
+      "bg": "#13264D",
+      "ratio": 7.73,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "dark",
+      "use": "chip text on soft tint",
+      "fg": "#34D399",
+      "bg": "#0F3033",
+      "ratio": 7.32,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "dark",
+      "use": "body text on app tint",
+      "fg": "#EEF3FF",
+      "bg": "#0C212A",
+      "ratio": 14.92,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "dark",
+      "use": "muted text on app tint",
+      "fg": "#A9B6D3",
+      "bg": "#0C212A",
+      "ratio": 8.14,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "dark",
+      "use": "accent text on app tint",
+      "fg": "#34D399",
+      "bg": "#0C212A",
+      "ratio": 8.62,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "dark",
+      "use": "link on app tint",
+      "fg": "#34D399",
+      "bg": "#0C212A",
+      "ratio": 8.62,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "app-chrome",
+      "use": "white text on app chrome",
+      "fg": "#FFFFFF",
+      "bg": "#0B5D3B",
+      "ratio": 7.94,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "app-chrome",
+      "use": "white text on app chrome gradient end",
+      "fg": "#FFFFFF",
+      "bg": "#0D6E46",
+      "ratio": 6.29,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "app-chrome",
+      "use": "muted text on app chrome",
+      "fg": "#A4EBD1",
+      "bg": "#0B5D3B",
+      "ratio": 5.81,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "app-chrome",
+      "use": "muted text on app chrome gradient end",
+      "fg": "#A4EBD1",
+      "bg": "#0D6E46",
+      "ratio": 4.61,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "app-chrome",
+      "use": "active nav indicator on app chrome",
+      "fg": "#34D399",
+      "bg": "#0B5D3B",
+      "min": 3,
+      "ratio": 4.13,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "app-chrome",
+      "use": "active nav indicator on app chrome gradient end",
+      "fg": "#34D399",
+      "bg": "#0D6E46",
+      "min": 3,
+      "ratio": 3.27,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "chrome",
+      "use": "app name on navy band",
+      "fg": "#34D399",
+      "bg": "#0C1B3A",
+      "ratio": 8.85,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "email",
+      "use": "app name on logo ground",
+      "fg": "#34D399",
+      "bg": "#010412",
+      "ratio": 10.63,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "email",
+      "use": "email button text",
+      "fg": "#FFFFFF",
+      "bg": "#0F7A4D",
+      "ratio": 5.36,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "email",
+      "use": "email link on white",
+      "fg": "#0F7A4D",
+      "bg": "#FFFFFF",
+      "ratio": 5.36,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "light",
+      "use": "button text on accent fill",
+      "fg": "#FFFFFF",
+      "bg": "#BE185D",
+      "ratio": 6.03,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "light",
+      "use": "button text on hover fill",
+      "fg": "#FFFFFF",
+      "bg": "#891953",
+      "ratio": 9.02,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "light",
+      "use": "accent text on page",
+      "fg": "#BE185D",
+      "bg": "#F7F9FF",
+      "ratio": 5.73,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "light",
+      "use": "accent text on surface",
+      "fg": "#BE185D",
+      "bg": "#FFFFFF",
+      "ratio": 6.03,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "light",
+      "use": "accent text on raised surface",
+      "fg": "#BE185D",
+      "bg": "#EEF2FF",
+      "ratio": 5.39,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "light",
+      "use": "link on page",
+      "fg": "#BE185D",
+      "bg": "#F7F9FF",
+      "ratio": 5.73,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "light",
+      "use": "link on surface",
+      "fg": "#BE185D",
+      "bg": "#FFFFFF",
+      "ratio": 6.03,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "light",
+      "use": "link on raised surface",
+      "fg": "#BE185D",
+      "bg": "#EEF2FF",
+      "ratio": 5.39,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "light",
+      "use": "chip text on soft tint",
+      "fg": "#891953",
+      "bg": "#F9E8EF",
+      "ratio": 7.65,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "light",
+      "use": "body text on app tint",
+      "fg": "#0C1B3A",
+      "bg": "#F4EEF7",
+      "ratio": 14.93,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "light",
+      "use": "muted text on app tint",
+      "fg": "#4A5568",
+      "bg": "#F4EEF7",
+      "ratio": 6.6,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "light",
+      "use": "accent text on app tint",
+      "fg": "#BE185D",
+      "bg": "#F4EEF7",
+      "ratio": 5.29,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "light",
+      "use": "link on app tint",
+      "fg": "#BE185D",
+      "bg": "#F4EEF7",
+      "ratio": 5.29,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "dark",
+      "use": "button text on accent fill",
+      "fg": "#081120",
+      "bg": "#F472B6",
+      "ratio": 7.13,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "dark",
+      "use": "button text on hover fill",
+      "fg": "#081120",
+      "bg": "#F795C8",
+      "ratio": 9.07,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "dark",
+      "use": "accent text on page",
+      "fg": "#F472B6",
+      "bg": "#081120",
+      "ratio": 7.13,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "dark",
+      "use": "accent text on surface",
+      "fg": "#F472B6",
+      "bg": "#0C1B3A",
+      "ratio": 6.42,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "dark",
+      "use": "accent text on raised surface",
+      "fg": "#F472B6",
+      "bg": "#13264D",
+      "ratio": 5.61,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "dark",
+      "use": "link on page",
+      "fg": "#F472B6",
+      "bg": "#081120",
+      "ratio": 7.13,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "dark",
+      "use": "link on surface",
+      "fg": "#F472B6",
+      "bg": "#0C1B3A",
+      "ratio": 6.42,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "dark",
+      "use": "link on raised surface",
+      "fg": "#F472B6",
+      "bg": "#13264D",
+      "ratio": 5.61,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "dark",
+      "use": "chip text on soft tint",
+      "fg": "#F472B6",
+      "bg": "#2E2138",
+      "ratio": 5.7,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "dark",
+      "use": "body text on app tint",
+      "fg": "#EEF3FF",
+      "bg": "#1B192C",
+      "ratio": 15.46,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "dark",
+      "use": "muted text on app tint",
+      "fg": "#A9B6D3",
+      "bg": "#1B192C",
+      "ratio": 8.44,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "dark",
+      "use": "accent text on app tint",
+      "fg": "#F472B6",
+      "bg": "#1B192C",
+      "ratio": 6.48,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "dark",
+      "use": "link on app tint",
+      "fg": "#F472B6",
+      "bg": "#1B192C",
+      "ratio": 6.48,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "app-chrome",
+      "use": "white text on app chrome",
+      "fg": "#FFFFFF",
+      "bg": "#8A1146",
+      "ratio": 9.33,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "app-chrome",
+      "use": "white text on app chrome gradient end",
+      "fg": "#FFFFFF",
+      "bg": "#A91554",
+      "ratio": 7.18,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "app-chrome",
+      "use": "muted text on app chrome",
+      "fg": "#FABEDD",
+      "bg": "#8A1146",
+      "ratio": 5.99,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "app-chrome",
+      "use": "muted text on app chrome gradient end",
+      "fg": "#FABEDD",
+      "bg": "#A91554",
+      "ratio": 4.61,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "app-chrome",
+      "use": "active nav indicator on app chrome",
+      "fg": "#F68BC3",
+      "bg": "#8A1146",
+      "min": 3,
+      "ratio": 4.17,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "app-chrome",
+      "use": "active nav indicator on app chrome gradient end",
+      "fg": "#F68BC3",
+      "bg": "#A91554",
+      "min": 3,
+      "ratio": 3.21,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "chrome",
+      "use": "app name on navy band",
+      "fg": "#F472B6",
+      "bg": "#0C1B3A",
+      "ratio": 6.42,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "email",
+      "use": "app name on logo ground",
+      "fg": "#F472B6",
+      "bg": "#010412",
+      "ratio": 7.71,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "email",
+      "use": "email button text",
+      "fg": "#FFFFFF",
+      "bg": "#BE185D",
+      "ratio": 6.03,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "email",
+      "use": "email link on white",
+      "fg": "#BE185D",
+      "bg": "#FFFFFF",
+      "ratio": 6.03,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "light",
+      "use": "button text on accent fill",
+      "fg": "#FFFFFF",
+      "bg": "#6D3FD9",
+      "ratio": 6.24,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "light",
+      "use": "button text on hover fill",
+      "fg": "#FFFFFF",
+      "bg": "#5034A9",
+      "ratio": 8.73,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "light",
+      "use": "accent text on page",
+      "fg": "#6D3FD9",
+      "bg": "#F7F9FF",
+      "ratio": 5.93,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "light",
+      "use": "accent text on surface",
+      "fg": "#6D3FD9",
+      "bg": "#FFFFFF",
+      "ratio": 6.24,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "light",
+      "use": "accent text on raised surface",
+      "fg": "#6D3FD9",
+      "bg": "#EEF2FF",
+      "ratio": 5.58,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "light",
+      "use": "link on page",
+      "fg": "#6D3FD9",
+      "bg": "#F7F9FF",
+      "ratio": 5.93,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "light",
+      "use": "link on surface",
+      "fg": "#6D3FD9",
+      "bg": "#FFFFFF",
+      "ratio": 6.24,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "light",
+      "use": "link on raised surface",
+      "fg": "#6D3FD9",
+      "bg": "#EEF2FF",
+      "ratio": 5.58,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "light",
+      "use": "chip text on soft tint",
+      "fg": "#5034A9",
+      "bg": "#F0ECFB",
+      "ratio": 7.52,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "light",
+      "use": "body text on app tint",
+      "fg": "#0C1B3A",
+      "bg": "#F0F0FD",
+      "ratio": 15.06,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "light",
+      "use": "muted text on app tint",
+      "fg": "#4A5568",
+      "bg": "#F0F0FD",
+      "ratio": 6.66,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "light",
+      "use": "accent text on app tint",
+      "fg": "#6D3FD9",
+      "bg": "#F0F0FD",
+      "ratio": 5.52,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "light",
+      "use": "link on app tint",
+      "fg": "#6D3FD9",
+      "bg": "#F0F0FD",
+      "ratio": 5.52,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "dark",
+      "use": "button text on accent fill",
+      "fg": "#081120",
+      "bg": "#A78BFA",
+      "ratio": 6.94,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "dark",
+      "use": "button text on hover fill",
+      "fg": "#081120",
+      "bg": "#BDA8FB",
+      "ratio": 9.13,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "dark",
+      "use": "accent text on page",
+      "fg": "#A78BFA",
+      "bg": "#081120",
+      "ratio": 6.94,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "dark",
+      "use": "accent text on surface",
+      "fg": "#A78BFA",
+      "bg": "#0C1B3A",
+      "ratio": 6.25,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "dark",
+      "use": "accent text on raised surface",
+      "fg": "#A78BFA",
+      "bg": "#13264D",
+      "ratio": 5.46,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "dark",
+      "use": "link on page",
+      "fg": "#A78BFA",
+      "bg": "#081120",
+      "ratio": 6.94,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "dark",
+      "use": "link on surface",
+      "fg": "#A78BFA",
+      "bg": "#0C1B3A",
+      "ratio": 6.25,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "dark",
+      "use": "link on raised surface",
+      "fg": "#A78BFA",
+      "bg": "#13264D",
+      "ratio": 5.46,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "dark",
+      "use": "chip text on soft tint",
+      "fg": "#A78BFA",
+      "bg": "#212543",
+      "ratio": 5.47,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "dark",
+      "use": "body text on app tint",
+      "fg": "#EEF3FF",
+      "bg": "#151B31",
+      "ratio": 15.32,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "dark",
+      "use": "muted text on app tint",
+      "fg": "#A9B6D3",
+      "bg": "#151B31",
+      "ratio": 8.36,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "dark",
+      "use": "accent text on app tint",
+      "fg": "#A78BFA",
+      "bg": "#151B31",
+      "ratio": 6.25,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "dark",
+      "use": "link on app tint",
+      "fg": "#A78BFA",
+      "bg": "#151B31",
+      "ratio": 6.25,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "app-chrome",
+      "use": "white text on app chrome",
+      "fg": "#FFFFFF",
+      "bg": "#4321A0",
+      "ratio": 10.69,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "app-chrome",
+      "use": "white text on app chrome gradient end",
+      "fg": "#FFFFFF",
+      "bg": "#5C33C2",
+      "ratio": 7.75,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "app-chrome",
+      "use": "muted text on app chrome",
+      "fg": "#CFBFFC",
+      "bg": "#4321A0",
+      "ratio": 6.37,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "app-chrome",
+      "use": "muted text on app chrome gradient end",
+      "fg": "#CFBFFC",
+      "bg": "#5C33C2",
+      "ratio": 4.62,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "app-chrome",
+      "use": "active nav indicator on app chrome",
+      "fg": "#B097FB",
+      "bg": "#4321A0",
+      "min": 3,
+      "ratio": 4.41,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "app-chrome",
+      "use": "active nav indicator on app chrome gradient end",
+      "fg": "#B097FB",
+      "bg": "#5C33C2",
+      "min": 3,
+      "ratio": 3.2,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "chrome",
+      "use": "app name on navy band",
+      "fg": "#A78BFA",
+      "bg": "#0C1B3A",
+      "ratio": 6.25,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "email",
+      "use": "app name on logo ground",
+      "fg": "#A78BFA",
+      "bg": "#010412",
+      "ratio": 7.51,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "email",
+      "use": "email button text",
+      "fg": "#FFFFFF",
+      "bg": "#6D3FD9",
+      "ratio": 6.24,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "email",
+      "use": "email link on white",
+      "fg": "#6D3FD9",
+      "bg": "#FFFFFF",
+      "ratio": 6.24,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "light",
+      "use": "button text on accent fill",
+      "fg": "#FFFFFF",
+      "bg": "#2563EB",
+      "ratio": 5.16,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "light",
+      "use": "button text on hover fill",
+      "fg": "#FFFFFF",
+      "bg": "#1E4DB6",
+      "ratio": 7.52,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "light",
+      "use": "accent text on page",
+      "fg": "#2563EB",
+      "bg": "#F7F9FF",
+      "ratio": 4.9,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "light",
+      "use": "accent text on surface",
+      "fg": "#2563EB",
+      "bg": "#FFFFFF",
+      "ratio": 5.16,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "light",
+      "use": "accent text on raised surface",
+      "fg": "#2563EB",
+      "bg": "#EEF2FF",
+      "ratio": 4.62,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "light",
+      "use": "link on page",
+      "fg": "#2563EB",
+      "bg": "#F7F9FF",
+      "ratio": 4.9,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "light",
+      "use": "link on surface",
+      "fg": "#2563EB",
+      "bg": "#FFFFFF",
+      "ratio": 5.16,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "light",
+      "use": "link on raised surface",
+      "fg": "#2563EB",
+      "bg": "#EEF2FF",
+      "ratio": 4.62,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "light",
+      "use": "chip text on soft tint",
+      "fg": "#1E4DB6",
+      "bg": "#E9EFFD",
+      "ratio": 6.52,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "light",
+      "use": "body text on app tint",
+      "fg": "#0C1B3A",
+      "bg": "#EDF2FE",
+      "ratio": 15.18,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "light",
+      "use": "muted text on app tint",
+      "fg": "#4A5568",
+      "bg": "#EDF2FE",
+      "ratio": 6.71,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "light",
+      "use": "accent text on app tint",
+      "fg": "#2563EB",
+      "bg": "#EDF2FE",
+      "ratio": 4.61,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "light",
+      "use": "link on app tint",
+      "fg": "#2563EB",
+      "bg": "#EDF2FE",
+      "ratio": 4.61,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "dark",
+      "use": "button text on accent fill",
+      "fg": "#081120",
+      "bg": "#6CA6FF",
+      "ratio": 7.68,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "dark",
+      "use": "button text on hover fill",
+      "fg": "#081120",
+      "bg": "#91BCFF",
+      "ratio": 9.75,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "dark",
+      "use": "accent text on page",
+      "fg": "#6CA6FF",
+      "bg": "#081120",
+      "ratio": 7.68,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "dark",
+      "use": "accent text on surface",
+      "fg": "#6CA6FF",
+      "bg": "#0C1B3A",
+      "ratio": 6.92,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "dark",
+      "use": "accent text on raised surface",
+      "fg": "#6CA6FF",
+      "bg": "#13264D",
+      "ratio": 6.04,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "dark",
+      "use": "link on page",
+      "fg": "#6CA6FF",
+      "bg": "#081120",
+      "ratio": 7.68,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "dark",
+      "use": "link on surface",
+      "fg": "#6CA6FF",
+      "bg": "#0C1B3A",
+      "ratio": 6.92,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "dark",
+      "use": "link on raised surface",
+      "fg": "#6CA6FF",
+      "bg": "#13264D",
+      "ratio": 6.04,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "dark",
+      "use": "chip text on soft tint",
+      "fg": "#6CA6FF",
+      "bg": "#182944",
+      "ratio": 5.92,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "dark",
+      "use": "body text on app tint",
+      "fg": "#EEF3FF",
+      "bg": "#101D32",
+      "ratio": 15.19,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "dark",
+      "use": "muted text on app tint",
+      "fg": "#A9B6D3",
+      "bg": "#101D32",
+      "ratio": 8.29,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "dark",
+      "use": "accent text on app tint",
+      "fg": "#6CA6FF",
+      "bg": "#101D32",
+      "ratio": 6.86,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "dark",
+      "use": "link on app tint",
+      "fg": "#6CA6FF",
+      "bg": "#101D32",
+      "ratio": 6.86,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "app-chrome",
+      "use": "white text on app chrome",
+      "fg": "#FFFFFF",
+      "bg": "#1E46BE",
+      "ratio": 7.85,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "app-chrome",
+      "use": "white text on app chrome gradient end",
+      "fg": "#FFFFFF",
+      "bg": "#2257D9",
+      "ratio": 6.11,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "app-chrome",
+      "use": "muted text on app chrome",
+      "fg": "#CDE1FF",
+      "bg": "#1E46BE",
+      "ratio": 5.91,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "app-chrome",
+      "use": "muted text on app chrome gradient end",
+      "fg": "#CDE1FF",
+      "bg": "#2257D9",
+      "ratio": 4.6,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "app-chrome",
+      "use": "active nav indicator on app chrome",
+      "fg": "#94BEFF",
+      "bg": "#1E46BE",
+      "min": 3,
+      "ratio": 4.13,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "app-chrome",
+      "use": "active nav indicator on app chrome gradient end",
+      "fg": "#94BEFF",
+      "bg": "#2257D9",
+      "min": 3,
+      "ratio": 3.22,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "chrome",
+      "use": "app name on navy band",
+      "fg": "#6CA6FF",
+      "bg": "#0C1B3A",
+      "ratio": 6.92,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "email",
+      "use": "app name on logo ground",
+      "fg": "#6CA6FF",
+      "bg": "#010412",
+      "ratio": 8.3,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "email",
+      "use": "email button text",
+      "fg": "#FFFFFF",
+      "bg": "#2563EB",
+      "ratio": 5.16,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "email",
+      "use": "email link on white",
+      "fg": "#2563EB",
+      "bg": "#FFFFFF",
+      "ratio": 5.16,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-light",
+      "use": "name on band top",
+      "fg": "#0C1B3A",
+      "bg": "#F7F9FF",
+      "ratio": 16.17,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band top",
+      "fg": "#4A5568",
+      "bg": "#F7F9FF",
+      "ratio": 7.14,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-light",
+      "use": "hovered name on band top",
+      "fg": "#0C1B3A",
+      "bg": "#F7F9FF",
+      "ratio": 16.17,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-light",
+      "use": "name on band accent glow",
+      "fg": "#0C1B3A",
+      "bg": "#E8EFFE",
+      "ratio": 14.76,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band accent glow",
+      "fg": "#4A5568",
+      "bg": "#E8EFFE",
+      "ratio": 6.52,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-light",
+      "use": "hovered name on band accent glow",
+      "fg": "#0C1B3A",
+      "bg": "#E8EFFE",
+      "ratio": 14.76,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-light",
+      "use": "name on band gold glow",
+      "fg": "#0C1B3A",
+      "bg": "#F7F6F2",
+      "ratio": 15.74,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band gold glow",
+      "fg": "#4A5568",
+      "bg": "#F7F6F2",
+      "ratio": 6.95,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-light",
+      "use": "hovered name on band gold glow",
+      "fg": "#0C1B3A",
+      "bg": "#F7F6F2",
+      "ratio": 15.74,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-light",
+      "use": "name on band foot",
+      "fg": "#0C1B3A",
+      "bg": "#EAEFFB",
+      "ratio": 14.78,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band foot",
+      "fg": "#4A5568",
+      "bg": "#EAEFFB",
+      "ratio": 6.53,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-light",
+      "use": "hovered name on band foot",
+      "fg": "#0C1B3A",
+      "bg": "#EAEFFB",
+      "ratio": 14.78,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-light",
+      "use": "name on chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-light",
+      "use": "\"powered by\" on chip",
+      "fg": "#4A5568",
+      "bg": "#FFFFFF",
+      "ratio": 7.52,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-light",
+      "use": "hovered name on chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-light",
+      "use": "name on hovered chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-light",
+      "use": "\"powered by\" on hovered chip",
+      "fg": "#4A5568",
+      "bg": "#FFFFFF",
+      "ratio": 7.52,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-light",
+      "use": "hovered name on hovered chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-dark",
+      "use": "name on band top",
+      "fg": "#FFFFFF",
+      "bg": "#0A1630",
+      "ratio": 17.94,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band top",
+      "fg": "#A9B6D3",
+      "bg": "#0A1630",
+      "ratio": 8.81,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-dark",
+      "use": "hovered name on band top",
+      "fg": "#FFFFFF",
+      "bg": "#0A1630",
+      "ratio": 17.94,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-dark",
+      "use": "name on band accent glow",
+      "fg": "#FFFFFF",
+      "bg": "#1A3556",
+      "ratio": 12.44,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band accent glow",
+      "fg": "#A9B6D3",
+      "bg": "#1A3556",
+      "ratio": 6.11,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-dark",
+      "use": "hovered name on band accent glow",
+      "fg": "#FFFFFF",
+      "bg": "#1A3556",
+      "ratio": 12.44,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-dark",
+      "use": "name on band gold glow",
+      "fg": "#FFFFFF",
+      "bg": "#383A36",
+      "ratio": 11.49,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band gold glow",
+      "fg": "#A9B6D3",
+      "bg": "#383A36",
+      "ratio": 5.64,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-dark",
+      "use": "hovered name on band gold glow",
+      "fg": "#FFFFFF",
+      "bg": "#383A36",
+      "ratio": 11.49,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-dark",
+      "use": "name on band foot",
+      "fg": "#FFFFFF",
+      "bg": "#060C18",
+      "ratio": 19.56,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band foot",
+      "fg": "#A9B6D3",
+      "bg": "#060C18",
+      "ratio": 9.61,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-dark",
+      "use": "hovered name on band foot",
+      "fg": "#FFFFFF",
+      "bg": "#060C18",
+      "ratio": 19.56,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-dark",
+      "use": "name on chip",
+      "fg": "#FFFFFF",
+      "bg": "#1B2946",
+      "ratio": 14.46,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on chip",
+      "fg": "#A9B6D3",
+      "bg": "#1B2946",
+      "ratio": 7.1,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-dark",
+      "use": "hovered name on chip",
+      "fg": "#FFFFFF",
+      "bg": "#1B2946",
+      "ratio": 14.46,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-dark",
+      "use": "name on hovered chip",
+      "fg": "#FFFFFF",
+      "bg": "#273450",
+      "ratio": 12.4,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on hovered chip",
+      "fg": "#A9B6D3",
+      "bg": "#273450",
+      "ratio": 6.09,
+      "pass": true
+    },
+    {
+      "scope": "core",
+      "mode": "powered-dark",
+      "use": "hovered name on hovered chip",
+      "fg": "#FFFFFF",
+      "bg": "#273450",
+      "ratio": 12.4,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-light",
+      "use": "name on band top",
+      "fg": "#0C1B3A",
+      "bg": "#F7F9FF",
+      "ratio": 16.17,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band top",
+      "fg": "#4A5568",
+      "bg": "#F7F9FF",
+      "ratio": 7.14,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-light",
+      "use": "hovered name on band top",
+      "fg": "#0C1B3A",
+      "bg": "#F7F9FF",
+      "ratio": 16.17,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-light",
+      "use": "name on band accent glow",
+      "fg": "#0C1B3A",
+      "bg": "#E6F0F9",
+      "ratio": 14.75,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band accent glow",
+      "fg": "#4A5568",
+      "bg": "#E6F0F9",
+      "ratio": 6.52,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-light",
+      "use": "hovered name on band accent glow",
+      "fg": "#0C1B3A",
+      "bg": "#E6F0F9",
+      "ratio": 14.75,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-light",
+      "use": "name on band gold glow",
+      "fg": "#0C1B3A",
+      "bg": "#F7F6F2",
+      "ratio": 15.74,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band gold glow",
+      "fg": "#4A5568",
+      "bg": "#F7F6F2",
+      "ratio": 6.95,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-light",
+      "use": "hovered name on band gold glow",
+      "fg": "#0C1B3A",
+      "bg": "#F7F6F2",
+      "ratio": 15.74,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-light",
+      "use": "name on band foot",
+      "fg": "#0C1B3A",
+      "bg": "#EAEFFB",
+      "ratio": 14.78,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band foot",
+      "fg": "#4A5568",
+      "bg": "#EAEFFB",
+      "ratio": 6.53,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-light",
+      "use": "hovered name on band foot",
+      "fg": "#0C1B3A",
+      "bg": "#EAEFFB",
+      "ratio": 14.78,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-light",
+      "use": "name on chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-light",
+      "use": "\"powered by\" on chip",
+      "fg": "#4A5568",
+      "bg": "#FFFFFF",
+      "ratio": 7.52,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-light",
+      "use": "hovered name on chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-light",
+      "use": "name on hovered chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-light",
+      "use": "\"powered by\" on hovered chip",
+      "fg": "#4A5568",
+      "bg": "#FFFFFF",
+      "ratio": 7.52,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-light",
+      "use": "hovered name on hovered chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-dark",
+      "use": "name on band top",
+      "fg": "#FFFFFF",
+      "bg": "#0A1630",
+      "ratio": 17.94,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band top",
+      "fg": "#A9B6D3",
+      "bg": "#0A1630",
+      "ratio": 8.81,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-dark",
+      "use": "hovered name on band top",
+      "fg": "#FFFFFF",
+      "bg": "#0A1630",
+      "ratio": 17.94,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-dark",
+      "use": "name on band accent glow",
+      "fg": "#FFFFFF",
+      "bg": "#153A59",
+      "ratio": 11.78,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band accent glow",
+      "fg": "#A9B6D3",
+      "bg": "#153A59",
+      "ratio": 5.79,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-dark",
+      "use": "hovered name on band accent glow",
+      "fg": "#FFFFFF",
+      "bg": "#153A59",
+      "ratio": 11.78,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-dark",
+      "use": "name on band gold glow",
+      "fg": "#FFFFFF",
+      "bg": "#383A36",
+      "ratio": 11.49,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band gold glow",
+      "fg": "#A9B6D3",
+      "bg": "#383A36",
+      "ratio": 5.64,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-dark",
+      "use": "hovered name on band gold glow",
+      "fg": "#FFFFFF",
+      "bg": "#383A36",
+      "ratio": 11.49,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-dark",
+      "use": "name on band foot",
+      "fg": "#FFFFFF",
+      "bg": "#060C18",
+      "ratio": 19.56,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band foot",
+      "fg": "#A9B6D3",
+      "bg": "#060C18",
+      "ratio": 9.61,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-dark",
+      "use": "hovered name on band foot",
+      "fg": "#FFFFFF",
+      "bg": "#060C18",
+      "ratio": 19.56,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-dark",
+      "use": "name on chip",
+      "fg": "#FFFFFF",
+      "bg": "#1B2946",
+      "ratio": 14.46,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on chip",
+      "fg": "#A9B6D3",
+      "bg": "#1B2946",
+      "ratio": 7.1,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-dark",
+      "use": "hovered name on chip",
+      "fg": "#FFFFFF",
+      "bg": "#1B2946",
+      "ratio": 14.46,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-dark",
+      "use": "name on hovered chip",
+      "fg": "#FFFFFF",
+      "bg": "#273450",
+      "ratio": 12.4,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on hovered chip",
+      "fg": "#A9B6D3",
+      "bg": "#273450",
+      "ratio": 6.09,
+      "pass": true
+    },
+    {
+      "scope": "timesheet",
+      "mode": "powered-dark",
+      "use": "hovered name on hovered chip",
+      "fg": "#FFFFFF",
+      "bg": "#273450",
+      "ratio": 12.4,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-light",
+      "use": "name on band top",
+      "fg": "#0C1B3A",
+      "bg": "#F7F9FF",
+      "ratio": 16.17,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band top",
+      "fg": "#4A5568",
+      "bg": "#F7F9FF",
+      "ratio": 7.14,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-light",
+      "use": "hovered name on band top",
+      "fg": "#0C1B3A",
+      "bg": "#F7F9FF",
+      "ratio": 16.17,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-light",
+      "use": "name on band accent glow",
+      "fg": "#0C1B3A",
+      "bg": "#E7F0F3",
+      "ratio": 14.71,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band accent glow",
+      "fg": "#4A5568",
+      "bg": "#E7F0F3",
+      "ratio": 6.5,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-light",
+      "use": "hovered name on band accent glow",
+      "fg": "#0C1B3A",
+      "bg": "#E7F0F3",
+      "ratio": 14.71,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-light",
+      "use": "name on band gold glow",
+      "fg": "#0C1B3A",
+      "bg": "#F7F6F2",
+      "ratio": 15.74,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band gold glow",
+      "fg": "#4A5568",
+      "bg": "#F7F6F2",
+      "ratio": 6.95,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-light",
+      "use": "hovered name on band gold glow",
+      "fg": "#0C1B3A",
+      "bg": "#F7F6F2",
+      "ratio": 15.74,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-light",
+      "use": "name on band foot",
+      "fg": "#0C1B3A",
+      "bg": "#EAEFFB",
+      "ratio": 14.78,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band foot",
+      "fg": "#4A5568",
+      "bg": "#EAEFFB",
+      "ratio": 6.53,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-light",
+      "use": "hovered name on band foot",
+      "fg": "#0C1B3A",
+      "bg": "#EAEFFB",
+      "ratio": 14.78,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-light",
+      "use": "name on chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-light",
+      "use": "\"powered by\" on chip",
+      "fg": "#4A5568",
+      "bg": "#FFFFFF",
+      "ratio": 7.52,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-light",
+      "use": "hovered name on chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-light",
+      "use": "name on hovered chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-light",
+      "use": "\"powered by\" on hovered chip",
+      "fg": "#4A5568",
+      "bg": "#FFFFFF",
+      "ratio": 7.52,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-light",
+      "use": "hovered name on hovered chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-dark",
+      "use": "name on band top",
+      "fg": "#FFFFFF",
+      "bg": "#0A1630",
+      "ratio": 17.94,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band top",
+      "fg": "#A9B6D3",
+      "bg": "#0A1630",
+      "ratio": 8.81,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-dark",
+      "use": "hovered name on band top",
+      "fg": "#FFFFFF",
+      "bg": "#0A1630",
+      "ratio": 17.94,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-dark",
+      "use": "name on band accent glow",
+      "fg": "#FFFFFF",
+      "bg": "#123C45",
+      "ratio": 11.94,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band accent glow",
+      "fg": "#A9B6D3",
+      "bg": "#123C45",
+      "ratio": 5.86,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-dark",
+      "use": "hovered name on band accent glow",
+      "fg": "#FFFFFF",
+      "bg": "#123C45",
+      "ratio": 11.94,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-dark",
+      "use": "name on band gold glow",
+      "fg": "#FFFFFF",
+      "bg": "#383A36",
+      "ratio": 11.49,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band gold glow",
+      "fg": "#A9B6D3",
+      "bg": "#383A36",
+      "ratio": 5.64,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-dark",
+      "use": "hovered name on band gold glow",
+      "fg": "#FFFFFF",
+      "bg": "#383A36",
+      "ratio": 11.49,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-dark",
+      "use": "name on band foot",
+      "fg": "#FFFFFF",
+      "bg": "#060C18",
+      "ratio": 19.56,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band foot",
+      "fg": "#A9B6D3",
+      "bg": "#060C18",
+      "ratio": 9.61,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-dark",
+      "use": "hovered name on band foot",
+      "fg": "#FFFFFF",
+      "bg": "#060C18",
+      "ratio": 19.56,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-dark",
+      "use": "name on chip",
+      "fg": "#FFFFFF",
+      "bg": "#1B2946",
+      "ratio": 14.46,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on chip",
+      "fg": "#A9B6D3",
+      "bg": "#1B2946",
+      "ratio": 7.1,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-dark",
+      "use": "hovered name on chip",
+      "fg": "#FFFFFF",
+      "bg": "#1B2946",
+      "ratio": 14.46,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-dark",
+      "use": "name on hovered chip",
+      "fg": "#FFFFFF",
+      "bg": "#273450",
+      "ratio": 12.4,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on hovered chip",
+      "fg": "#A9B6D3",
+      "bg": "#273450",
+      "ratio": 6.09,
+      "pass": true
+    },
+    {
+      "scope": "inventory",
+      "mode": "powered-dark",
+      "use": "hovered name on hovered chip",
+      "fg": "#FFFFFF",
+      "bg": "#273450",
+      "ratio": 12.4,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-light",
+      "use": "name on band top",
+      "fg": "#0C1B3A",
+      "bg": "#F7F9FF",
+      "ratio": 16.17,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band top",
+      "fg": "#4A5568",
+      "bg": "#F7F9FF",
+      "ratio": 7.14,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-light",
+      "use": "hovered name on band top",
+      "fg": "#0C1B3A",
+      "bg": "#F7F9FF",
+      "ratio": 16.17,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-light",
+      "use": "name on band accent glow",
+      "fg": "#0C1B3A",
+      "bg": "#F3E9F4",
+      "ratio": 14.4,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band accent glow",
+      "fg": "#4A5568",
+      "bg": "#F3E9F4",
+      "ratio": 6.36,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-light",
+      "use": "hovered name on band accent glow",
+      "fg": "#0C1B3A",
+      "bg": "#F3E9F4",
+      "ratio": 14.4,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-light",
+      "use": "name on band gold glow",
+      "fg": "#0C1B3A",
+      "bg": "#F7F6F2",
+      "ratio": 15.74,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band gold glow",
+      "fg": "#4A5568",
+      "bg": "#F7F6F2",
+      "ratio": 6.95,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-light",
+      "use": "hovered name on band gold glow",
+      "fg": "#0C1B3A",
+      "bg": "#F7F6F2",
+      "ratio": 15.74,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-light",
+      "use": "name on band foot",
+      "fg": "#0C1B3A",
+      "bg": "#EAEFFB",
+      "ratio": 14.78,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band foot",
+      "fg": "#4A5568",
+      "bg": "#EAEFFB",
+      "ratio": 6.53,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-light",
+      "use": "hovered name on band foot",
+      "fg": "#0C1B3A",
+      "bg": "#EAEFFB",
+      "ratio": 14.78,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-light",
+      "use": "name on chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-light",
+      "use": "\"powered by\" on chip",
+      "fg": "#4A5568",
+      "bg": "#FFFFFF",
+      "ratio": 7.52,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-light",
+      "use": "hovered name on chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-light",
+      "use": "name on hovered chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-light",
+      "use": "\"powered by\" on hovered chip",
+      "fg": "#4A5568",
+      "bg": "#FFFFFF",
+      "ratio": 7.52,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-light",
+      "use": "hovered name on hovered chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-dark",
+      "use": "name on band top",
+      "fg": "#FFFFFF",
+      "bg": "#0A1630",
+      "ratio": 17.94,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band top",
+      "fg": "#A9B6D3",
+      "bg": "#0A1630",
+      "ratio": 8.81,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-dark",
+      "use": "hovered name on band top",
+      "fg": "#FFFFFF",
+      "bg": "#0A1630",
+      "ratio": 17.94,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-dark",
+      "use": "name on band accent glow",
+      "fg": "#FFFFFF",
+      "bg": "#39284B",
+      "ratio": 13.29,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band accent glow",
+      "fg": "#A9B6D3",
+      "bg": "#39284B",
+      "ratio": 6.53,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-dark",
+      "use": "hovered name on band accent glow",
+      "fg": "#FFFFFF",
+      "bg": "#39284B",
+      "ratio": 13.29,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-dark",
+      "use": "name on band gold glow",
+      "fg": "#FFFFFF",
+      "bg": "#383A36",
+      "ratio": 11.49,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band gold glow",
+      "fg": "#A9B6D3",
+      "bg": "#383A36",
+      "ratio": 5.64,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-dark",
+      "use": "hovered name on band gold glow",
+      "fg": "#FFFFFF",
+      "bg": "#383A36",
+      "ratio": 11.49,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-dark",
+      "use": "name on band foot",
+      "fg": "#FFFFFF",
+      "bg": "#060C18",
+      "ratio": 19.56,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band foot",
+      "fg": "#A9B6D3",
+      "bg": "#060C18",
+      "ratio": 9.61,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-dark",
+      "use": "hovered name on band foot",
+      "fg": "#FFFFFF",
+      "bg": "#060C18",
+      "ratio": 19.56,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-dark",
+      "use": "name on chip",
+      "fg": "#FFFFFF",
+      "bg": "#1B2946",
+      "ratio": 14.46,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on chip",
+      "fg": "#A9B6D3",
+      "bg": "#1B2946",
+      "ratio": 7.1,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-dark",
+      "use": "hovered name on chip",
+      "fg": "#FFFFFF",
+      "bg": "#1B2946",
+      "ratio": 14.46,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-dark",
+      "use": "name on hovered chip",
+      "fg": "#FFFFFF",
+      "bg": "#273450",
+      "ratio": 12.4,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on hovered chip",
+      "fg": "#A9B6D3",
+      "bg": "#273450",
+      "ratio": 6.09,
+      "pass": true
+    },
+    {
+      "scope": "scheduler",
+      "mode": "powered-dark",
+      "use": "hovered name on hovered chip",
+      "fg": "#FFFFFF",
+      "bg": "#273450",
+      "ratio": 12.4,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-light",
+      "use": "name on band top",
+      "fg": "#0C1B3A",
+      "bg": "#F7F9FF",
+      "ratio": 16.17,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band top",
+      "fg": "#4A5568",
+      "bg": "#F7F9FF",
+      "ratio": 7.14,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-light",
+      "use": "hovered name on band top",
+      "fg": "#0C1B3A",
+      "bg": "#F7F9FF",
+      "ratio": 16.17,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-light",
+      "use": "name on band accent glow",
+      "fg": "#0C1B3A",
+      "bg": "#EDECFC",
+      "ratio": 14.59,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band accent glow",
+      "fg": "#4A5568",
+      "bg": "#EDECFC",
+      "ratio": 6.45,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-light",
+      "use": "hovered name on band accent glow",
+      "fg": "#0C1B3A",
+      "bg": "#EDECFC",
+      "ratio": 14.59,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-light",
+      "use": "name on band gold glow",
+      "fg": "#0C1B3A",
+      "bg": "#F7F6F2",
+      "ratio": 15.74,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band gold glow",
+      "fg": "#4A5568",
+      "bg": "#F7F6F2",
+      "ratio": 6.95,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-light",
+      "use": "hovered name on band gold glow",
+      "fg": "#0C1B3A",
+      "bg": "#F7F6F2",
+      "ratio": 15.74,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-light",
+      "use": "name on band foot",
+      "fg": "#0C1B3A",
+      "bg": "#EAEFFB",
+      "ratio": 14.78,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band foot",
+      "fg": "#4A5568",
+      "bg": "#EAEFFB",
+      "ratio": 6.53,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-light",
+      "use": "hovered name on band foot",
+      "fg": "#0C1B3A",
+      "bg": "#EAEFFB",
+      "ratio": 14.78,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-light",
+      "use": "name on chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-light",
+      "use": "\"powered by\" on chip",
+      "fg": "#4A5568",
+      "bg": "#FFFFFF",
+      "ratio": 7.52,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-light",
+      "use": "hovered name on chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-light",
+      "use": "name on hovered chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-light",
+      "use": "\"powered by\" on hovered chip",
+      "fg": "#4A5568",
+      "bg": "#FFFFFF",
+      "ratio": 7.52,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-light",
+      "use": "hovered name on hovered chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-dark",
+      "use": "name on band top",
+      "fg": "#FFFFFF",
+      "bg": "#0A1630",
+      "ratio": 17.94,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band top",
+      "fg": "#A9B6D3",
+      "bg": "#0A1630",
+      "ratio": 8.81,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-dark",
+      "use": "hovered name on band top",
+      "fg": "#FFFFFF",
+      "bg": "#0A1630",
+      "ratio": 17.94,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-dark",
+      "use": "name on band accent glow",
+      "fg": "#FFFFFF",
+      "bg": "#292D58",
+      "ratio": 13.03,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band accent glow",
+      "fg": "#A9B6D3",
+      "bg": "#292D58",
+      "ratio": 6.4,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-dark",
+      "use": "hovered name on band accent glow",
+      "fg": "#FFFFFF",
+      "bg": "#292D58",
+      "ratio": 13.03,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-dark",
+      "use": "name on band gold glow",
+      "fg": "#FFFFFF",
+      "bg": "#383A36",
+      "ratio": 11.49,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band gold glow",
+      "fg": "#A9B6D3",
+      "bg": "#383A36",
+      "ratio": 5.64,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-dark",
+      "use": "hovered name on band gold glow",
+      "fg": "#FFFFFF",
+      "bg": "#383A36",
+      "ratio": 11.49,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-dark",
+      "use": "name on band foot",
+      "fg": "#FFFFFF",
+      "bg": "#060C18",
+      "ratio": 19.56,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band foot",
+      "fg": "#A9B6D3",
+      "bg": "#060C18",
+      "ratio": 9.61,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-dark",
+      "use": "hovered name on band foot",
+      "fg": "#FFFFFF",
+      "bg": "#060C18",
+      "ratio": 19.56,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-dark",
+      "use": "name on chip",
+      "fg": "#FFFFFF",
+      "bg": "#1B2946",
+      "ratio": 14.46,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on chip",
+      "fg": "#A9B6D3",
+      "bg": "#1B2946",
+      "ratio": 7.1,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-dark",
+      "use": "hovered name on chip",
+      "fg": "#FFFFFF",
+      "bg": "#1B2946",
+      "ratio": 14.46,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-dark",
+      "use": "name on hovered chip",
+      "fg": "#FFFFFF",
+      "bg": "#273450",
+      "ratio": 12.4,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on hovered chip",
+      "fg": "#A9B6D3",
+      "bg": "#273450",
+      "ratio": 6.09,
+      "pass": true
+    },
+    {
+      "scope": "learn",
+      "mode": "powered-dark",
+      "use": "hovered name on hovered chip",
+      "fg": "#FFFFFF",
+      "bg": "#273450",
+      "ratio": 12.4,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-light",
+      "use": "name on band top",
+      "fg": "#0C1B3A",
+      "bg": "#F7F9FF",
+      "ratio": 16.17,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band top",
+      "fg": "#4A5568",
+      "bg": "#F7F9FF",
+      "ratio": 7.14,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-light",
+      "use": "hovered name on band top",
+      "fg": "#0C1B3A",
+      "bg": "#F7F9FF",
+      "ratio": 16.17,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-light",
+      "use": "name on band accent glow",
+      "fg": "#0C1B3A",
+      "bg": "#E8EFFE",
+      "ratio": 14.76,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band accent glow",
+      "fg": "#4A5568",
+      "bg": "#E8EFFE",
+      "ratio": 6.52,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-light",
+      "use": "hovered name on band accent glow",
+      "fg": "#0C1B3A",
+      "bg": "#E8EFFE",
+      "ratio": 14.76,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-light",
+      "use": "name on band gold glow",
+      "fg": "#0C1B3A",
+      "bg": "#F7F6F2",
+      "ratio": 15.74,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band gold glow",
+      "fg": "#4A5568",
+      "bg": "#F7F6F2",
+      "ratio": 6.95,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-light",
+      "use": "hovered name on band gold glow",
+      "fg": "#0C1B3A",
+      "bg": "#F7F6F2",
+      "ratio": 15.74,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-light",
+      "use": "name on band foot",
+      "fg": "#0C1B3A",
+      "bg": "#EAEFFB",
+      "ratio": 14.78,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-light",
+      "use": "\"powered by\" on band foot",
+      "fg": "#4A5568",
+      "bg": "#EAEFFB",
+      "ratio": 6.53,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-light",
+      "use": "hovered name on band foot",
+      "fg": "#0C1B3A",
+      "bg": "#EAEFFB",
+      "ratio": 14.78,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-light",
+      "use": "name on chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-light",
+      "use": "\"powered by\" on chip",
+      "fg": "#4A5568",
+      "bg": "#FFFFFF",
+      "ratio": 7.52,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-light",
+      "use": "hovered name on chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-light",
+      "use": "name on hovered chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-light",
+      "use": "\"powered by\" on hovered chip",
+      "fg": "#4A5568",
+      "bg": "#FFFFFF",
+      "ratio": 7.52,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-light",
+      "use": "hovered name on hovered chip",
+      "fg": "#0C1B3A",
+      "bg": "#FFFFFF",
+      "ratio": 17.02,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-dark",
+      "use": "name on band top",
+      "fg": "#FFFFFF",
+      "bg": "#0A1630",
+      "ratio": 17.94,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band top",
+      "fg": "#A9B6D3",
+      "bg": "#0A1630",
+      "ratio": 8.81,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-dark",
+      "use": "hovered name on band top",
+      "fg": "#FFFFFF",
+      "bg": "#0A1630",
+      "ratio": 17.94,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-dark",
+      "use": "name on band accent glow",
+      "fg": "#FFFFFF",
+      "bg": "#1E3359",
+      "ratio": 12.55,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band accent glow",
+      "fg": "#A9B6D3",
+      "bg": "#1E3359",
+      "ratio": 6.16,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-dark",
+      "use": "hovered name on band accent glow",
+      "fg": "#FFFFFF",
+      "bg": "#1E3359",
+      "ratio": 12.55,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-dark",
+      "use": "name on band gold glow",
+      "fg": "#FFFFFF",
+      "bg": "#383A36",
+      "ratio": 11.49,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band gold glow",
+      "fg": "#A9B6D3",
+      "bg": "#383A36",
+      "ratio": 5.64,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-dark",
+      "use": "hovered name on band gold glow",
+      "fg": "#FFFFFF",
+      "bg": "#383A36",
+      "ratio": 11.49,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-dark",
+      "use": "name on band foot",
+      "fg": "#FFFFFF",
+      "bg": "#060C18",
+      "ratio": 19.56,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on band foot",
+      "fg": "#A9B6D3",
+      "bg": "#060C18",
+      "ratio": 9.61,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-dark",
+      "use": "hovered name on band foot",
+      "fg": "#FFFFFF",
+      "bg": "#060C18",
+      "ratio": 19.56,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-dark",
+      "use": "name on chip",
+      "fg": "#FFFFFF",
+      "bg": "#1B2946",
+      "ratio": 14.46,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on chip",
+      "fg": "#A9B6D3",
+      "bg": "#1B2946",
+      "ratio": 7.1,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-dark",
+      "use": "hovered name on chip",
+      "fg": "#FFFFFF",
+      "bg": "#1B2946",
+      "ratio": 14.46,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-dark",
+      "use": "name on hovered chip",
+      "fg": "#FFFFFF",
+      "bg": "#273450",
+      "ratio": 12.4,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-dark",
+      "use": "\"powered by\" on hovered chip",
+      "fg": "#A9B6D3",
+      "bg": "#273450",
+      "ratio": 6.09,
+      "pass": true
+    },
+    {
+      "scope": "ops",
+      "mode": "powered-dark",
+      "use": "hovered name on hovered chip",
+      "fg": "#FFFFFF",
+      "bg": "#273450",
+      "ratio": 12.4,
+      "pass": true
+    }
+  ]
+}

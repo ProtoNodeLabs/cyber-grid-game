@@ -1,0 +1,57 @@
+/* PNL brand v1.5.2. Lockup: PNL logo + app mark + app name. Generated, do not edit. */
+.pnl-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--pnl-font-display);
+  line-height: 1;
+  text-decoration: none;
+}
+/* The real logo PNG, untouched. On the navy band the baked-in dark square is
+   dissolved with a blend, never by editing the file. */
+.pnl-lockup__logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  object-fit: contain;
+  flex: none;
+}
+.pnl-lockup--on-navy .pnl-lockup__logo { mix-blend-mode: lighten; }
+.pnl-lockup__rule {
+  width: 1px;
+  height: 28px;
+  background: currentColor;
+  opacity: .22;
+  flex: none;
+}
+.pnl-lockup__mark { width: 32px; height: 32px; flex: none; display: block; }
+.pnl-lockup__name { display: grid; gap: 5px; }
+.pnl-lockup__app { font-size: 18px; font-weight: 700; letter-spacing: -.01em; color: var(--pnl-text); }
+.pnl-lockup__app b { font-weight: 700; color: var(--pnl-accent-text); }
+.pnl-lockup__by {
+  font-family: var(--pnl-font-mono);
+  font-size: 9.5px;
+  font-weight: 500;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--pnl-text-muted);
+}
+.pnl-lockup--on-navy { color: var(--pnl-chrome-text); }
+.pnl-lockup--on-navy .pnl-lockup__app { color: var(--pnl-chrome-text); }
+.pnl-lockup--on-navy .pnl-lockup__app b { color: var(--pnl-chrome-accent); }
+.pnl-lockup--on-navy .pnl-lockup__by { color: var(--pnl-chrome-text-muted); }
+/* On the app's own chrome (v1.4.0): white name, tinted light byline. The mark
+   carries the app colour. The chrome is lighter than the logo artwork, so a blend
+   would wash it out: the logo is shown as a round medallion instead (a clip of the
+   untouched PNG, never an edit). */
+.pnl-lockup--on-chrome { color: var(--app-chrome-text); }
+.pnl-lockup.pnl-lockup--on-chrome .pnl-lockup__logo { mix-blend-mode: normal; border-radius: 50%; box-shadow: 0 0 0 1px rgba(255, 255, 255, .18); }
+.pnl-lockup--on-chrome .pnl-lockup__app,
+.pnl-lockup--on-chrome .pnl-lockup__app b { color: var(--app-chrome-text); }
+.pnl-lockup--on-chrome .pnl-lockup__by { color: var(--app-chrome-muted); }
+.pnl-lockup--sm { gap: 9px; }
+.pnl-lockup--sm .pnl-lockup__logo { width: 30px; height: 30px; border-radius: 8px; }
+.pnl-lockup--sm .pnl-lockup__mark { width: 24px; height: 24px; }
+.pnl-lockup--sm .pnl-lockup__rule { height: 20px; }
+.pnl-lockup--sm .pnl-lockup__app { font-size: 15px; }
+.pnl-lockup--sm .pnl-lockup__by { display: none; }

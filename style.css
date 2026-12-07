@@ -486,3 +486,15 @@ body {
     transform: translateY(40px);
   }
 }
+
+/* Powered by Proto Node Labs band: pinned to the bottom edge, only while the Play button is
+   showing (the pre-game menu). Never over a run. */
+body .pnl-game-band {
+  position: fixed;
+  inset: auto 0 0 0;
+  z-index: 5;
+}
+
+body:not(:has(#playBtn:not(.is-hidden))) .pnl-game-band {
+  display: none;
+}
